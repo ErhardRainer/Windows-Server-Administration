@@ -1,0 +1,105 @@
+# Task template for PowerShell scripts in this repository.
+# Rename this file for a real task, for example:
+#   restore-hyperv-checkpoint.yaml
+#
+# Required fields for a new task:
+#   schema_version, task, source, description, implementation, change_history
+
+schema_version: "1.0"
+
+task:
+  id: "restore-hyperv-checkpoint-template"
+  status: "open"
+  type: "powershell-script"
+  priority: "normal"
+  domain: "HyperV"
+  category: "maintenance"
+  title: "Restore Hyper-V checkpoint"
+  owner: "unassigned"
+  created: "2026-05-01"
+
+source:
+  path: "HyperV/maintenance/Restore-HyperVCheckpoint.ps1"
+  derived_from: "comment-based help and script parameters"
+  related_documentation: "HyperV/maintenance/Restore-HyperVCheckpoint.md"
+
+description:
+  de: |
+    Dieses Template beschreibt eine Aufgabe fuer ein PowerShell-Skript, das einen
+    vorhandenen Hyper-V-Checkpoint fuer eine virtuelle Maschine wiederherstellt.
+    Die Struktur wurde aus Restore-HyperVCheckpoint.ps1 abgeleitet und kann fuer
+    neue Skript-, Dokumentations- oder Review-Aufgaben angepasst werden.
+  en: |
+    This template describes a task for a PowerShell script that restores an
+    existing Hyper-V checkpoint for a virtual machine. The structure was derived
+    from Restore-HyperVCheckpoint.ps1 and can be adapted for new script,
+    documentation, or review tasks.
+
+implementation:
+  script:
+    file_name: "Restore-HyperVCheckpoint.ps1"
+    command_name: "Restore-HyperVCheckpoint"
+    synopsis:
+      de: "Stellt einen Hyper-V-Checkpoint fuer eine virtuelle Maschine wieder her."
+      en: "Restores a Hyper-V checkpoint for a virtual machine."
+    behavior:
+      - "Resolve the virtual machine by VMName with Get-VM."
+      - "Resolve the checkpoint by CheckpointName with Get-VMSnapshot."
+      - "Restore the checkpoint with Restore-VMSnapshot."
+      - "Use -Confirm:$false when Force is supplied."
+    parameters:
+      - name: "VMName"
+        type: "string"
+        mandatory: true
+        description:
+          de: "Name der virtuellen Maschine."
+          en: "Name of the virtual machine."
+      - name: "CheckpointName"
+        type: "string"
+        mandatory: true
+        description:
+          de: "Name des wiederherzustellenden Checkpoints."
+          en: "Name of the checkpoint to restore."
+      - name: "Force"
+        type: "switch"
+        mandatory: false
+        description:
+          de: "Unterdrueckt die interaktive Bestaetigung von Restore-VMSnapshot."
+          en: "Suppresses the interactive confirmation prompt from Restore-VMSnapshot."
+    example:
+      command: '.\Restore-HyperVCheckpoint.ps1 -VMName "SQL01" -CheckpointName "BeforePatch"'
+      expected_result:
+        de: "Der Checkpoint BeforePatch der VM SQL01 wird zur Wiederherstellung ausgewaehlt."
+        en: "The BeforePatch checkpoint of VM SQL01 is selected for restore."
+
+requirements:
+  modules:
+    - "Hyper-V"
+  permissions:
+    - "Administrative rights on the Hyper-V host"
+  safety_notes:
+    - "Restoring a checkpoint can discard the current VM state after the checkpoint."
+    - "Use Force only when the restore operation has already been approved."
+
+acceptance_criteria:
+  - "Task data includes German and English descriptions."
+  - "All script parameters are represented with name, type, mandatory flag, and bilingual description."
+  - "The operational behavior and example are traceable to the source script."
+  - "The change history is updated whenever this task file is modified."
+
+validation:
+  manual_checks:
+    - "Verify that the referenced script path exists."
+    - "Verify that parameter names match the PowerShell param block."
+    - "Verify that the example command matches the script usage."
+  suggested_commands:
+    - 'Test-Path "HyperV/maintenance/Restore-HyperVCheckpoint.ps1"'
+    - 'Get-Command ".\HyperV\maintenance\Restore-HyperVCheckpoint.ps1" -Syntax'
+
+change_history:
+  - date: "2026-05-01"
+    author: "Codex"
+    change_type: "created"
+    description:
+      de: "Task-Template aus Restore-HyperVCheckpoint.ps1 abgeleitet und zweisprachige Description ergaenzt."
+      en: "Created task template from Restore-HyperVCheckpoint.ps1 and added bilingual description."
