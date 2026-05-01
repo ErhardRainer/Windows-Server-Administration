@@ -53,11 +53,15 @@ Diese Skripte lesen AD-Strukturen und AD-nahe Konfigurationen aus, ohne Zielobje
 | `documentation/Export-ADPrivilegedGroupInventory.ps1` | [ps1](ActiveDirectory/documentation/Export-ADPrivilegedGroupInventory.ps1) | [md](ActiveDirectory/documentation/Export-ADPrivilegedGroupInventory.md) | Liest AD Privileged Group Inventory aus und erstellt eine Dokumentation oder einen Bericht. |
 | `documentation/Export-ADServiceAccountInventory.ps1` | [ps1](ActiveDirectory/documentation/Export-ADServiceAccountInventory.ps1) | [md](ActiveDirectory/documentation/Export-ADServiceAccountInventory.md) | Liest AD Service Account Inventory aus und erstellt eine Dokumentation oder einen Bericht. |
 | `documentation/Export-ADUserInventory.ps1` | [ps1](ActiveDirectory/documentation/Export-ADUserInventory.ps1) | [md](ActiveDirectory/documentation/Export-ADUserInventory.md) | Liest AD User Inventory aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-ADTrustInventory.ps1` | – | – | Liest AD-Vertrauensstellungen (Forest- und Domain-Trusts) aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-ADSiteInventory.ps1` | – | – | Liest AD Sites, Subnetze und Standortverknuepfungen aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-ADSchemaInventory.ps1` | – | – | Liest AD-Schema-Version und benutzerdefinierte Schema-Erweiterungen aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-ADAuditPolicy.ps1` | – | – | Liest die konfigurierten Auditrichtlinien auf Domaincontrollern aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-ADDefaultDomainPolicy.ps1` | – | – | Liest die Standarddomaenenrichtlinie und Standarddomaenencontrollerrichtlinie aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-ADTrustInventory.ps1` | [ps1](ActiveDirectory/documentation/Export-ADTrustInventory.ps1) | [md](ActiveDirectory/documentation/Export-ADTrustInventory.md) | Liest AD-Vertrauensstellungen (Forest- und Domain-Trusts) aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-ADSiteInventory.ps1` | [ps1](ActiveDirectory/documentation/Export-ADSiteInventory.ps1) | [md](ActiveDirectory/documentation/Export-ADSiteInventory.md) | Liest AD Sites, Subnetze und Standortverknuepfungen aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-ADSchemaInventory.ps1` | [ps1](ActiveDirectory/documentation/Export-ADSchemaInventory.ps1) | [md](ActiveDirectory/documentation/Export-ADSchemaInventory.md) | Liest AD-Schema-Version und benutzerdefinierte Schema-Erweiterungen aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-ADAuditPolicy.ps1` | [ps1](ActiveDirectory/documentation/Export-ADAuditPolicy.ps1) | [md](ActiveDirectory/documentation/Export-ADAuditPolicy.md) | Liest die konfigurierten Auditrichtlinien auf Domaincontrollern aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-ADDefaultDomainPolicy.ps1` | [ps1](ActiveDirectory/documentation/Export-ADDefaultDomainPolicy.ps1) | [md](ActiveDirectory/documentation/Export-ADDefaultDomainPolicy.md) | Liest die Standarddomaenenrichtlinie und Standarddomaenencontrollerrichtlinie aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-ADDomainControllerInventory.ps1` | [ps1](ActiveDirectory/documentation/Export-ADDomainControllerInventory.ps1) | [md](ActiveDirectory/documentation/Export-ADDomainControllerInventory.md) | Liest Domaincontroller, Rollen, Site-Zuordnung und Betriebssystemstaende aus und erstellt eine Uebersicht. |
+| `documentation/Export-ADFsmORoleInventory.ps1` | [ps1](ActiveDirectory/documentation/Export-ADFsmORoleInventory.ps1) | [md](ActiveDirectory/documentation/Export-ADFsmORoleInventory.md) | Liest FSMO-Rolleninhaber und Rollenverteilung aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-ADGpoBackupReport.ps1` | [ps1](ActiveDirectory/documentation/Export-ADGpoBackupReport.ps1) | [md](ActiveDirectory/documentation/Export-ADGpoBackupReport.md) | Dokumentiert vorhandene GPO-Backups mit Version, Datum und Zielpfad. |
+| `documentation/Export-ADGroupNestingReport.ps1` | [ps1](ActiveDirectory/documentation/Export-ADGroupNestingReport.ps1) | [md](ActiveDirectory/documentation/Export-ADGroupNestingReport.md) | Erstellt eine Uebersicht verschachtelter Gruppen und Mitgliedschaftspfade. |
 
 #### [`audit/`](ActiveDirectory/audit/README.md)
 
@@ -74,12 +78,17 @@ Diese Skripte pruefen Active Directory auf Abweichungen, Risiken und Betriebspro
 | `audit/Test-ADPrivilegedAccountUsage.ps1` | [ps1](ActiveDirectory/audit/Test-ADPrivilegedAccountUsage.ps1) | [md](ActiveDirectory/audit/Test-ADPrivilegedAccountUsage.md) | Prueft AD Privileged Account Usage auf Zustand, Abweichungen oder Risiken. |
 | `audit/Test-ADReplicationHealth.ps1` | [ps1](ActiveDirectory/audit/Test-ADReplicationHealth.ps1) | [md](ActiveDirectory/audit/Test-ADReplicationHealth.md) | Prueft AD Replication Health auf Zustand, Abweichungen oder Risiken. |
 | `audit/Test-ADStaleComputerAccounts.ps1` | [ps1](ActiveDirectory/audit/Test-ADStaleComputerAccounts.ps1) | [md](ActiveDirectory/audit/Test-ADStaleComputerAccounts.md) | Prueft AD Stale Computer Accounts auf Zustand, Abweichungen oder Risiken. |
-| `audit/Test-ADTrustHealth.ps1` | – | – | Prueft AD-Vertrauensstellungen auf Erreichbarkeit, Kerberos-Funktionstuechtigkeit und bekannte Fehlermuster. |
-| `audit/Test-ADKerberosHealth.ps1` | – | – | Prueft Kerberos-Dienste auf Domaincontrollern auf Zustand und typische Konfigurationsfehler. |
-| `audit/Test-ADSitesTopology.ps1` | – | – | Prueft AD Sites, Subnetze und Standortverknuepfungen auf Konsistenz und Abweichungen. |
-| `audit/Test-ADGpoSettings.ps1` | – | – | Prueft GPO-Konfigurationen auf fehlende Verknuepfungen, deaktivierte Richtlinien und bekannte Risikokonfigurationen. |
-| `audit/Test-ADSchemaVersion.ps1` | – | – | Prueft die AD-Schema-Version auf erwarteten Stand und Konsistenz zwischen den Domaincontrollern. |
-| `audit/Test-ADSysvolReplication.ps1` | – | – | Prueft die SYSVOL-Replikation (DFSR) auf Zustand, Rueckstand und Fehlermuster. |
+| `audit/Test-ADTrustHealth.ps1` | [ps1](ActiveDirectory/audit/Test-ADTrustHealth.ps1) | [md](ActiveDirectory/audit/Test-ADTrustHealth.md) | Prueft AD-Vertrauensstellungen auf Erreichbarkeit, Kerberos-Funktionstuechtigkeit und bekannte Fehlermuster. |
+| `audit/Test-ADKerberosHealth.ps1` | [ps1](ActiveDirectory/audit/Test-ADKerberosHealth.ps1) | [md](ActiveDirectory/audit/Test-ADKerberosHealth.md) | Prueft Kerberos-Dienste auf Domaincontrollern auf Zustand und typische Konfigurationsfehler. |
+| `audit/Test-ADSitesTopology.ps1` | [ps1](ActiveDirectory/audit/Test-ADSitesTopology.ps1) | [md](ActiveDirectory/audit/Test-ADSitesTopology.md) | Prueft AD Sites, Subnetze und Standortverknuepfungen auf Konsistenz und Abweichungen. |
+| `audit/Test-ADGpoSettings.ps1` | [ps1](ActiveDirectory/audit/Test-ADGpoSettings.ps1) | [md](ActiveDirectory/audit/Test-ADGpoSettings.md) | Prueft GPO-Konfigurationen auf fehlende Verknuepfungen, deaktivierte Richtlinien und bekannte Risikokonfigurationen. |
+| `audit/Test-ADSchemaVersion.ps1` | [ps1](ActiveDirectory/audit/Test-ADSchemaVersion.ps1) | [md](ActiveDirectory/audit/Test-ADSchemaVersion.md) | Prueft die AD-Schema-Version auf erwarteten Stand und Konsistenz zwischen den Domaincontrollern. |
+| `audit/Test-ADSysvolReplication.ps1` | [ps1](ActiveDirectory/audit/Test-ADSysvolReplication.ps1) | [md](ActiveDirectory/audit/Test-ADSysvolReplication.md) | Prueft die SYSVOL-Replikation (DFSR) auf Zustand, Rueckstand und Fehlermuster. |
+| `audit/Test-ADDomainControllerHealth.ps1` | [ps1](ActiveDirectory/audit/Test-ADDomainControllerHealth.ps1) | [md](ActiveDirectory/audit/Test-ADDomainControllerHealth.md) | Prueft Domaincontroller auf Erreichbarkeit, Dienste, Replikation und kritische Ereignisse. |
+| `audit/Test-ADDuplicateSpn.ps1` | [ps1](ActiveDirectory/audit/Test-ADDuplicateSpn.ps1) | [md](ActiveDirectory/audit/Test-ADDuplicateSpn.md) | Prueft doppelte oder fehlerhafte Service Principal Names auf Konflikte und Betriebsrisiken. |
+| `audit/Test-ADLdapSecurity.ps1` | [ps1](ActiveDirectory/audit/Test-ADLdapSecurity.ps1) | [md](ActiveDirectory/audit/Test-ADLdapSecurity.md) | Prueft LDAP Signing, Channel Binding und unsichere LDAP-Bindungen. |
+| `audit/Test-ADPrivilegedGroupNesting.ps1` | [ps1](ActiveDirectory/audit/Test-ADPrivilegedGroupNesting.ps1) | [md](ActiveDirectory/audit/Test-ADPrivilegedGroupNesting.md) | Prueft verschachtelte Mitgliedschaften in privilegierten Gruppen auf unerwuenschte Eskalationspfade. |
+| `audit/Test-ADTimeSynchronization.ps1` | [ps1](ActiveDirectory/audit/Test-ADTimeSynchronization.ps1) | [md](ActiveDirectory/audit/Test-ADTimeSynchronization.md) | Prueft Zeitabweichungen zwischen Domaincontrollern, PDC Emulator und Referenzzeitquelle. |
 
 #### [`provisioning/`](ActiveDirectory/provisioning/README.md)
 
@@ -102,12 +111,16 @@ Diese Skripte legen AD-Objekte an oder aendern definierte Eigenschaften. Sie eig
 | `provisioning/Set-ADOrganizationalUnitDelegation.ps1` | [ps1](ActiveDirectory/provisioning/Set-ADOrganizationalUnitDelegation.ps1) | [md](ActiveDirectory/provisioning/Set-ADOrganizationalUnitDelegation.md) | Aendert AD Organizational Unit Delegation anhand definierter Vorgaben. |
 | `provisioning/Set-ADUserAttributes.ps1` | [ps1](ActiveDirectory/provisioning/Set-ADUserAttributes.ps1) | [md](ActiveDirectory/provisioning/Set-ADUserAttributes.md) | Aendert AD User Attributes anhand definierter Vorgaben. |
 | `provisioning/Set-ADUserHomeDrive.ps1` | [ps1](ActiveDirectory/provisioning/Set-ADUserHomeDrive.ps1) | [md](ActiveDirectory/provisioning/Set-ADUserHomeDrive.md) | Aendert AD User Home Drive anhand definierter Vorgaben. |
-| `provisioning/New-ADUser.ps1` | – | – | Legt einen einzelnen AD-Benutzer ohne Vorlage nach definierten Standardvorgaben an. |
-| `provisioning/New-ADGroup.ps1` | – | – | Legt eine einzelne AD-Gruppe nach definierten Standardvorgaben an. |
-| `provisioning/New-ADFineGrainedPasswordPolicy.ps1` | – | – | Legt eine feingranulare Kennwortrichtlinie (PSO) nach definierten Standardvorgaben an. |
-| `provisioning/Enable-ADRecycleBin.ps1` | – | – | Aktiviert den AD-Papierkorb auf Forestebene, sofern noch nicht aktiv. |
-| `provisioning/Set-ADUserPassword.ps1` | – | – | Setzt das Passwort eines AD-Benutzers auf einen definierten Zustand oder erzwingt das Zuruecksetzen. |
-| `provisioning/New-ADContact.ps1` | – | – | Legt ein AD-Kontaktobjekt fuer externe Personen oder Systeme nach definierten Standardvorgaben an. |
+| `provisioning/New-ADUser.ps1` | [ps1](ActiveDirectory/provisioning/New-ADUser.ps1) | [md](ActiveDirectory/provisioning/New-ADUser.md) | Legt einen einzelnen AD-Benutzer ohne Vorlage nach definierten Standardvorgaben an. |
+| `provisioning/New-ADGroup.ps1` | [ps1](ActiveDirectory/provisioning/New-ADGroup.ps1) | [md](ActiveDirectory/provisioning/New-ADGroup.md) | Legt eine einzelne AD-Gruppe nach definierten Standardvorgaben an. |
+| `provisioning/New-ADFineGrainedPasswordPolicy.ps1` | [ps1](ActiveDirectory/provisioning/New-ADFineGrainedPasswordPolicy.ps1) | [md](ActiveDirectory/provisioning/New-ADFineGrainedPasswordPolicy.md) | Legt eine feingranulare Kennwortrichtlinie (PSO) nach definierten Standardvorgaben an. |
+| `provisioning/Enable-ADRecycleBin.ps1` | [ps1](ActiveDirectory/provisioning/Enable-ADRecycleBin.ps1) | [md](ActiveDirectory/provisioning/Enable-ADRecycleBin.md) | Aktiviert den AD-Papierkorb auf Forestebene, sofern noch nicht aktiv. |
+| `provisioning/Set-ADUserPassword.ps1` | [ps1](ActiveDirectory/provisioning/Set-ADUserPassword.ps1) | [md](ActiveDirectory/provisioning/Set-ADUserPassword.md) | Setzt das Passwort eines AD-Benutzers auf einen definierten Zustand oder erzwingt das Zuruecksetzen. |
+| `provisioning/New-ADContact.ps1` | [ps1](ActiveDirectory/provisioning/New-ADContact.ps1) | [md](ActiveDirectory/provisioning/New-ADContact.md) | Legt ein AD-Kontaktobjekt fuer externe Personen oder Systeme nach definierten Standardvorgaben an. |
+| `provisioning/Add-ADGroupMember.ps1` | [ps1](ActiveDirectory/provisioning/Add-ADGroupMember.ps1) | [md](ActiveDirectory/provisioning/Add-ADGroupMember.md) | Fuegt einen Benutzer, Computer oder eine Gruppe gezielt einer AD-Gruppe hinzu. |
+| `provisioning/New-ADGmsa.ps1` | [ps1](ActiveDirectory/provisioning/New-ADGmsa.ps1) | [md](ActiveDirectory/provisioning/New-ADGmsa.md) | Legt ein gruppenverwaltetes Dienstkonto mit erlaubten Hosts nach definierten Vorgaben an. |
+| `provisioning/New-ADOrganizationalUnit.ps1` | [ps1](ActiveDirectory/provisioning/New-ADOrganizationalUnit.ps1) | [md](ActiveDirectory/provisioning/New-ADOrganizationalUnit.md) | Legt eine einzelne OU mit optionalem Schutz vor versehentlichem Loeschen und Beschreibung an. |
+| `provisioning/Set-ADAccountExpiration.ps1` | [ps1](ActiveDirectory/provisioning/Set-ADAccountExpiration.ps1) | [md](ActiveDirectory/provisioning/Set-ADAccountExpiration.md) | Setzt oder entfernt Ablaufdaten fuer AD-Konten nach Vorgabe. |
 
 #### [`maintenance/`](ActiveDirectory/maintenance/README.md)
 
@@ -126,11 +139,16 @@ Diese Skripte decken laufende Pflege, Bereinigung und Rueckbau im AD ab. Sie sol
 | `maintenance/Remove-ADServiceAccount.ps1` | [ps1](ActiveDirectory/maintenance/Remove-ADServiceAccount.ps1) | [md](ActiveDirectory/maintenance/Remove-ADServiceAccount.md) | Entfernt AD Service Account kontrolliert nach Freigabe oder Rueckbauplan. |
 | `maintenance/Remove-ADUser.ps1` | [ps1](ActiveDirectory/maintenance/Remove-ADUser.ps1) | [md](ActiveDirectory/maintenance/Remove-ADUser.md) | Entfernt AD User kontrolliert nach Freigabe oder Rueckbauplan. |
 | `maintenance/Reset-ADExpiredServiceAccountPassword.ps1` | [ps1](ActiveDirectory/maintenance/Reset-ADExpiredServiceAccountPassword.ps1) | [md](ActiveDirectory/maintenance/Reset-ADExpiredServiceAccountPassword.md) | Setzt AD Expired Service Account Password kontrolliert auf einen definierten Zustand zurueck. |
-| `maintenance/Disable-ADInactiveComputers.ps1` | – | – | Deaktiviert inaktive Computerkonten nach definierten Inaktivitaetsschwellenwerten kontrolliert. |
-| `maintenance/Move-ADComputerToOU.ps1` | – | – | Verschiebt ein Computerkonto in eine andere OU nach definierten Vorgaben. |
-| `maintenance/Move-ADUserToOU.ps1` | – | – | Verschiebt ein Benutzerkonto in eine andere OU nach definierten Vorgaben. |
-| `maintenance/Sync-ADGroupMembership.ps1` | – | – | Gleicht Gruppenmitgliedschaften aus einer Quellliste oder einem Template ab und korrigiert Abweichungen kontrolliert. |
-| `maintenance/Purge-ADDeletedObjects.ps1` | – | – | Entfernt geloeschte Objekte unwiderruflich aus dem AD-Papierkorb nach Ablauf der Aufbewahrungsfrist. |
+| `maintenance/Disable-ADInactiveComputers.ps1` | [ps1](ActiveDirectory/maintenance/Disable-ADInactiveComputers.ps1) | [md](ActiveDirectory/maintenance/Disable-ADInactiveComputers.md) | Deaktiviert inaktive Computerkonten nach definierten Inaktivitaetsschwellenwerten kontrolliert. |
+| `maintenance/Move-ADComputerToOU.ps1` | [ps1](ActiveDirectory/maintenance/Move-ADComputerToOU.ps1) | [md](ActiveDirectory/maintenance/Move-ADComputerToOU.md) | Verschiebt ein Computerkonto in eine andere OU nach definierten Vorgaben. |
+| `maintenance/Move-ADUserToOU.ps1` | [ps1](ActiveDirectory/maintenance/Move-ADUserToOU.ps1) | [md](ActiveDirectory/maintenance/Move-ADUserToOU.md) | Verschiebt ein Benutzerkonto in eine andere OU nach definierten Vorgaben. |
+| `maintenance/Sync-ADGroupMembership.ps1` | [ps1](ActiveDirectory/maintenance/Sync-ADGroupMembership.ps1) | [md](ActiveDirectory/maintenance/Sync-ADGroupMembership.md) | Gleicht Gruppenmitgliedschaften aus einer Quellliste oder einem Template ab und korrigiert Abweichungen kontrolliert. |
+| `maintenance/Purge-ADDeletedObjects.ps1` | [ps1](ActiveDirectory/maintenance/Purge-ADDeletedObjects.ps1) | [md](ActiveDirectory/maintenance/Purge-ADDeletedObjects.md) | Entfernt geloeschte Objekte unwiderruflich aus dem AD-Papierkorb nach Ablauf der Aufbewahrungsfrist. |
+| `maintenance/Backup-ADGpo.ps1` | [ps1](ActiveDirectory/maintenance/Backup-ADGpo.ps1) | [md](ActiveDirectory/maintenance/Backup-ADGpo.md) | Sichert eine oder mehrere GPOs in ein definiertes Backup-Ziel. |
+| `maintenance/Disable-ADUserAccount.ps1` | [ps1](ActiveDirectory/maintenance/Disable-ADUserAccount.ps1) | [md](ActiveDirectory/maintenance/Disable-ADUserAccount.md) | Deaktiviert ein Benutzerkonto kontrolliert mit optionaler Beschreibung und Protokollierung. |
+| `maintenance/Repair-ADComputerSecureChannel.ps1` | [ps1](ActiveDirectory/maintenance/Repair-ADComputerSecureChannel.ps1) | [md](ActiveDirectory/maintenance/Repair-ADComputerSecureChannel.md) | Prueft und repariert den Secure Channel eines Computerkontos kontrolliert. |
+| `maintenance/Restore-ADGpo.ps1` | [ps1](ActiveDirectory/maintenance/Restore-ADGpo.ps1) | [md](ActiveDirectory/maintenance/Restore-ADGpo.md) | Stellt eine GPO aus einem Backup kontrolliert wieder her. |
+| `maintenance/Unlock-ADUserAccount.ps1` | [ps1](ActiveDirectory/maintenance/Unlock-ADUserAccount.ps1) | [md](ActiveDirectory/maintenance/Unlock-ADUserAccount.md) | Entsperrt ein Benutzerkonto nach Pruefung und optionaler Protokollierung. |
 
 ### Common
 
@@ -152,8 +170,10 @@ Diese Skripte standardisieren Ausgabeformate und Ablageorte fuer Admin-Ergebniss
 | `export/New-AdminReportFolder.ps1` | [ps1](Common/export/New-AdminReportFolder.ps1) | [md](Common/export/New-AdminReportFolder.md) | Legt Admin Report Folder nach definierten Standardvorgaben an. |
 | `export/Remove-AdminReportFolder.ps1` | [ps1](Common/export/Remove-AdminReportFolder.ps1) | [md](Common/export/Remove-AdminReportFolder.md) | Entfernt Admin Report Folder kontrolliert nach Freigabe oder Rueckbauplan. |
 | `export/Set-AdminReportFolder.ps1` | [ps1](Common/export/Set-AdminReportFolder.ps1) | [md](Common/export/Set-AdminReportFolder.md) | Aendert Admin Report Folder anhand definierter Vorgaben. |
-| `export/ConvertTo-AdminXmlReport.ps1` | – | – | Wandelt Admin-Ergebnisse in ein standardisiertes XML-Zielformat um. |
-| `export/Export-AdminPdfReport.ps1` | – | – | Erstellt einen Admin-Bericht als PDF-Datei fuer Dokumentation und Uebergaben. |
+| `export/ConvertTo-AdminXmlReport.ps1` | [ps1](Common/export/ConvertTo-AdminXmlReport.ps1) | [md](Common/export/ConvertTo-AdminXmlReport.md) | Wandelt Admin-Ergebnisse in ein standardisiertes XML-Zielformat um. |
+| `export/Export-AdminPdfReport.ps1` | [ps1](Common/export/Export-AdminPdfReport.ps1) | [md](Common/export/Export-AdminPdfReport.md) | Erstellt einen Admin-Bericht als PDF-Datei fuer Dokumentation und Uebergaben. |
+| `export/ConvertTo-AdminCliXmlReport.ps1` | [ps1](Common/export/ConvertTo-AdminCliXmlReport.ps1) | [md](Common/export/ConvertTo-AdminCliXmlReport.md) | Wandelt Admin-Ergebnisse in ein CliXML-Format fuer spaetere PowerShell-Auswertung um. |
+| `export/Export-AdminReportBundle.ps1` | [ps1](Common/export/Export-AdminReportBundle.ps1) | [md](Common/export/Export-AdminReportBundle.md) | Buendelt mehrere Admin-Berichte in ein Zielverzeichnis mit Manifest. |
 
 #### [`logging/`](Common/logging/README.md)
 
@@ -170,11 +190,13 @@ Diese Skripte kapseln Protokollierung, Transcripts, Fehlerausgabe und Log-Aufbew
 | `logging/Write-AdminErrorRecord.ps1` | [ps1](Common/logging/Write-AdminErrorRecord.ps1) | [md](Common/logging/Write-AdminErrorRecord.md) | Schreibt Admin Error Record in ein einheitliches Ausgabe- oder Logformat. |
 | `logging/Write-AdminLogEntry.ps1` | [ps1](Common/logging/Write-AdminLogEntry.ps1) | [md](Common/logging/Write-AdminLogEntry.md) | Schreibt Admin Log Entry in ein einheitliches Ausgabe- oder Logformat. |
 | `logging/Write-AdminVerboseMessage.ps1` | [ps1](Common/logging/Write-AdminVerboseMessage.ps1) | [md](Common/logging/Write-AdminVerboseMessage.md) | Schreibt Admin Verbose Message in ein einheitliches Ausgabe- oder Logformat. |
-| `logging/Write-AdminWarningMessage.ps1` | – | – | Schreibt eine Admin-Warnmeldung in ein einheitliches Ausgabe- oder Logformat. |
-| `logging/Write-AdminInfoMessage.ps1` | – | – | Schreibt eine Admin-Informationsmeldung in ein einheitliches Ausgabe- oder Logformat. |
-| `logging/Get-AdminTranscriptPath.ps1` | – | – | Liest den konfigurierten Transcript-Pfad fuer die aktuelle Admin-Session aus. |
-| `logging/Archive-AdminLog.ps1` | – | – | Archiviert Admin-Logdateien nach definierten Aufbewahrungsregeln und Zielverzeichnissen. |
-| `logging/Rotate-AdminTranscript.ps1` | – | – | Rotiert und archiviert abgeschlossene Admin-Transcripts nach definierten Aufbewahrungsregeln. |
+| `logging/Write-AdminWarningMessage.ps1` | [ps1](Common/logging/Write-AdminWarningMessage.ps1) | [md](Common/logging/Write-AdminWarningMessage.md) | Schreibt eine Admin-Warnmeldung in ein einheitliches Ausgabe- oder Logformat. |
+| `logging/Write-AdminInfoMessage.ps1` | [ps1](Common/logging/Write-AdminInfoMessage.ps1) | [md](Common/logging/Write-AdminInfoMessage.md) | Schreibt eine Admin-Informationsmeldung in ein einheitliches Ausgabe- oder Logformat. |
+| `logging/Get-AdminTranscriptPath.ps1` | [ps1](Common/logging/Get-AdminTranscriptPath.ps1) | [md](Common/logging/Get-AdminTranscriptPath.md) | Liest den konfigurierten Transcript-Pfad fuer die aktuelle Admin-Session aus. |
+| `logging/Archive-AdminLog.ps1` | [ps1](Common/logging/Archive-AdminLog.ps1) | [md](Common/logging/Archive-AdminLog.md) | Archiviert Admin-Logdateien nach definierten Aufbewahrungsregeln und Zielverzeichnissen. |
+| `logging/Rotate-AdminTranscript.ps1` | [ps1](Common/logging/Rotate-AdminTranscript.ps1) | [md](Common/logging/Rotate-AdminTranscript.md) | Rotiert und archiviert abgeschlossene Admin-Transcripts nach definierten Aufbewahrungsregeln. |
+| `logging/Get-AdminLogSummary.ps1` | [ps1](Common/logging/Get-AdminLogSummary.ps1) | [md](Common/logging/Get-AdminLogSummary.md) | Erstellt eine kurze Zusammenfassung aus Admin-Logs fuer Review und Uebergabe. |
+| `logging/New-AdminLogFile.ps1` | [ps1](Common/logging/New-AdminLogFile.ps1) | [md](Common/logging/New-AdminLogFile.md) | Erstellt eine neue Logdatei mit Standardnamen, Zielpfad und Metadaten. |
 
 #### [`remoting/`](Common/remoting/README.md)
 
@@ -188,9 +210,11 @@ Diese Skripte buendeln PowerShell-Remoting-Aufgaben fuer entfernte Server. Sie d
 | `remoting/Receive-AdminRemoteJob.ps1` | [ps1](Common/remoting/Receive-AdminRemoteJob.ps1) | [md](Common/remoting/Receive-AdminRemoteJob.md) | Sammelt Admin Remote Job ein und bereitet die Ergebnisse auf. |
 | `remoting/Remove-AdminPSSessionSet.ps1` | [ps1](Common/remoting/Remove-AdminPSSessionSet.ps1) | [md](Common/remoting/Remove-AdminPSSessionSet.md) | Entfernt Admin PS Session Set kontrolliert nach Freigabe oder Rueckbauplan. |
 | `remoting/Test-AdminRemotingEndpoint.ps1` | [ps1](Common/remoting/Test-AdminRemotingEndpoint.ps1) | [md](Common/remoting/Test-AdminRemotingEndpoint.md) | Prueft Admin Remoting Endpoint auf Zustand, Abweichungen oder Risiken. |
-| `remoting/Test-AdminWinRmConfiguration.ps1` | – | – | Prueft WinRM-Konfiguration, Listener und Authentifizierungseinstellungen auf Zielservern. |
-| `remoting/Invoke-AdminParallelRemoteCommand.ps1` | – | – | Fuehrt einen Befehl gleichzeitig auf mehreren Zielservern aus und aggregiert die Ergebnisse. |
-| `remoting/Test-AdminPSRemotingPrerequisites.ps1` | – | – | Prueft alle Voraussetzungen fuer PowerShell-Remoting (CredSSP, HTTPS, Auth, Firewall) auf Zielservern. |
+| `remoting/Test-AdminWinRmConfiguration.ps1` | [ps1](Common/remoting/Test-AdminWinRmConfiguration.ps1) | [md](Common/remoting/Test-AdminWinRmConfiguration.md) | Prueft WinRM-Konfiguration, Listener und Authentifizierungseinstellungen auf Zielservern. |
+| `remoting/Invoke-AdminParallelRemoteCommand.ps1` | [ps1](Common/remoting/Invoke-AdminParallelRemoteCommand.ps1) | [md](Common/remoting/Invoke-AdminParallelRemoteCommand.md) | Fuehrt einen Befehl gleichzeitig auf mehreren Zielservern aus und aggregiert die Ergebnisse. |
+| `remoting/Test-AdminPSRemotingPrerequisites.ps1` | [ps1](Common/remoting/Test-AdminPSRemotingPrerequisites.ps1) | [md](Common/remoting/Test-AdminPSRemotingPrerequisites.md) | Prueft alle Voraussetzungen fuer PowerShell-Remoting (CredSSP, HTTPS, Auth, Firewall) auf Zielservern. |
+| `remoting/Copy-AdminItemToRemoteHost.ps1` | [ps1](Common/remoting/Copy-AdminItemToRemoteHost.ps1) | [md](Common/remoting/Copy-AdminItemToRemoteHost.md) | Kopiert Dateien oder Ordner auf entfernte Zielserver fuer Admin-Aufgaben. |
+| `remoting/Invoke-AdminRemoteScriptFile.ps1` | [ps1](Common/remoting/Invoke-AdminRemoteScriptFile.ps1) | [md](Common/remoting/Invoke-AdminRemoteScriptFile.md) | Fuehrt eine lokale Skriptdatei kontrolliert auf entfernten Zielservern aus. |
 
 ### FileServer
 
@@ -211,10 +235,14 @@ Diese Skripte lesen Freigaben, Volumes, NTFS-Rechte, FSRM-Konfigurationen, Schat
 | `documentation/Export-FsrmQuotaReport.ps1` | [ps1](FileServer/documentation/Export-FsrmQuotaReport.ps1) | [md](FileServer/documentation/Export-FsrmQuotaReport.md) | Liest FSRM Quota Report aus und erstellt eine Dokumentation oder einen Bericht. |
 | `documentation/Export-HomeDirectoryInventory.ps1` | [ps1](FileServer/documentation/Export-HomeDirectoryInventory.ps1) | [md](FileServer/documentation/Export-HomeDirectoryInventory.md) | Liest Home Directory Inventory aus und erstellt eine Dokumentation oder einen Bericht. |
 | `documentation/Export-NtfsPermissionReport.ps1` | [ps1](FileServer/documentation/Export-NtfsPermissionReport.ps1) | [md](FileServer/documentation/Export-NtfsPermissionReport.md) | Liest NTFS Permission Report aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-SmbSessionInventory.ps1` | – | – | Liest aktive SMB-Sitzungen und verbundene Benutzer aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-SmbOpenFilesInventory.ps1` | – | – | Liest aktuell geoeffnete Dateien ueber SMB-Freigaben aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-DfsNamespaceInventory.ps1` | – | – | Liest DFS-Namespace-Konfiguration, Ordner und Ziele aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-DfsReplicationInventory.ps1` | – | – | Liest DFS-Replikationsgruppen, Mitglieder und Verbindungen aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-SmbSessionInventory.ps1` | [ps1](FileServer/documentation/Export-SmbSessionInventory.ps1) | [md](FileServer/documentation/Export-SmbSessionInventory.md) | Liest aktive SMB-Sitzungen und verbundene Benutzer aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-SmbOpenFilesInventory.ps1` | [ps1](FileServer/documentation/Export-SmbOpenFilesInventory.ps1) | [md](FileServer/documentation/Export-SmbOpenFilesInventory.md) | Liest aktuell geoeffnete Dateien ueber SMB-Freigaben aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-DfsNamespaceInventory.ps1` | [ps1](FileServer/documentation/Export-DfsNamespaceInventory.ps1) | [md](FileServer/documentation/Export-DfsNamespaceInventory.md) | Liest DFS-Namespace-Konfiguration, Ordner und Ziele aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-DfsReplicationInventory.ps1` | [ps1](FileServer/documentation/Export-DfsReplicationInventory.ps1) | [md](FileServer/documentation/Export-DfsReplicationInventory.md) | Liest DFS-Replikationsgruppen, Mitglieder und Verbindungen aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-FileServerCapacityReport.ps1` | [ps1](FileServer/documentation/Export-FileServerCapacityReport.ps1) | [md](FileServer/documentation/Export-FileServerCapacityReport.md) | Erstellt einen Kapazitaetsbericht zu Volumes, Freigaben und Wachstum. |
+| `documentation/Export-FileServerLargeFilesReport.ps1` | [ps1](FileServer/documentation/Export-FileServerLargeFilesReport.ps1) | [md](FileServer/documentation/Export-FileServerLargeFilesReport.md) | Listet grosse Dateien nach Pfad, Besitzer und Alter fuer Kapazitaetsanalysen. |
+| `documentation/Export-FileShareEffectiveAccessReport.ps1` | [ps1](FileServer/documentation/Export-FileShareEffectiveAccessReport.ps1) | [md](FileServer/documentation/Export-FileShareEffectiveAccessReport.md) | Dokumentiert effektive Zugriffe auf Freigaben fuer definierte Benutzer oder Gruppen. |
+| `documentation/Export-FsrmFileScreenTemplateInventory.ps1` | [ps1](FileServer/documentation/Export-FsrmFileScreenTemplateInventory.ps1) | [md](FileServer/documentation/Export-FsrmFileScreenTemplateInventory.md) | Liest FSRM File-Screen-Vorlagen und Dateigruppen aus und erstellt eine Dokumentation. |
 
 #### [`audit/`](FileServer/audit/README.md)
 
@@ -230,11 +258,16 @@ Diese Skripte pruefen Dateiserver auf typische Betriebs- und Sicherheitsrisiken.
 | `audit/Test-FileSharePermissions.ps1` | [ps1](FileServer/audit/Test-FileSharePermissions.ps1) | [md](FileServer/audit/Test-FileSharePermissions.md) | Prueft File Share Permissions auf Zustand, Abweichungen oder Risiken. |
 | `audit/Test-NtfsInheritance.ps1` | [ps1](FileServer/audit/Test-NtfsInheritance.ps1) | [md](FileServer/audit/Test-NtfsInheritance.md) | Prueft NTFS Inheritance auf Zustand, Abweichungen oder Risiken. |
 | `audit/Test-OrphanedNtfsPermissions.ps1` | [ps1](FileServer/audit/Test-OrphanedNtfsPermissions.ps1) | [md](FileServer/audit/Test-OrphanedNtfsPermissions.md) | Prueft Orphaned NTFS Permissions auf Zustand, Abweichungen oder Risiken. |
-| `audit/Test-FileServerSmb1Status.ps1` | – | – | Prueft, ob das unsichere SMB1-Protokoll auf dem Dateiserver aktiv ist. |
-| `audit/Test-FileServerOpenSessions.ps1` | – | – | Prueft aktive SMB-Sitzungen auf ungewoehnliche Verbindungsquellen oder Mengen. |
-| `audit/Test-FileServerAccessBasedEnumeration.ps1` | – | – | Prueft, ob Access-Based Enumeration auf Freigaben korrekt aktiviert und konfiguriert ist. |
-| `audit/Test-FileShareStalePermissions.ps1` | – | – | Prueft Freigabe- und NTFS-Berechtigungen auf veraltete, geloeschte oder nicht mehr vorhandene Konten. |
-| `audit/Test-FileServerVolumeConsistency.ps1` | – | – | Prueft Volumes auf Dateisystemfehler, Inkonsistenzen und CHKDSK-Bedarf. |
+| `audit/Test-FileServerSmb1Status.ps1` | [ps1](FileServer/audit/Test-FileServerSmb1Status.ps1) | [md](FileServer/audit/Test-FileServerSmb1Status.md) | Prueft, ob das unsichere SMB1-Protokoll auf dem Dateiserver aktiv ist. |
+| `audit/Test-FileServerOpenSessions.ps1` | [ps1](FileServer/audit/Test-FileServerOpenSessions.ps1) | [md](FileServer/audit/Test-FileServerOpenSessions.md) | Prueft aktive SMB-Sitzungen auf ungewoehnliche Verbindungsquellen oder Mengen. |
+| `audit/Test-FileServerAccessBasedEnumeration.ps1` | [ps1](FileServer/audit/Test-FileServerAccessBasedEnumeration.ps1) | [md](FileServer/audit/Test-FileServerAccessBasedEnumeration.md) | Prueft, ob Access-Based Enumeration auf Freigaben korrekt aktiviert und konfiguriert ist. |
+| `audit/Test-FileShareStalePermissions.ps1` | [ps1](FileServer/audit/Test-FileShareStalePermissions.ps1) | [md](FileServer/audit/Test-FileShareStalePermissions.md) | Prueft Freigabe- und NTFS-Berechtigungen auf veraltete, geloeschte oder nicht mehr vorhandene Konten. |
+| `audit/Test-FileServerVolumeConsistency.ps1` | [ps1](FileServer/audit/Test-FileServerVolumeConsistency.ps1) | [md](FileServer/audit/Test-FileServerVolumeConsistency.md) | Prueft Volumes auf Dateisystemfehler, Inkonsistenzen und CHKDSK-Bedarf. |
+| `audit/Test-DfsNamespaceTargets.ps1` | [ps1](FileServer/audit/Test-DfsNamespaceTargets.ps1) | [md](FileServer/audit/Test-DfsNamespaceTargets.md) | Prueft DFS-Namespace-Ziele auf Erreichbarkeit und Konsistenz. |
+| `audit/Test-DfsReplicationHealth.ps1` | [ps1](FileServer/audit/Test-DfsReplicationHealth.ps1) | [md](FileServer/audit/Test-DfsReplicationHealth.md) | Prueft DFSR-Replikationsgruppen auf Rueckstand, Fehler und deaktivierte Verbindungen. |
+| `audit/Test-FileServerBackupReadiness.ps1` | [ps1](FileServer/audit/Test-FileServerBackupReadiness.ps1) | [md](FileServer/audit/Test-FileServerBackupReadiness.md) | Prueft, ob Freigaben, Volumes und Schattenkopien fuer Backup geeignet sind. |
+| `audit/Test-SmbShareEncryption.ps1` | [ps1](FileServer/audit/Test-SmbShareEncryption.ps1) | [md](FileServer/audit/Test-SmbShareEncryption.md) | Prueft SMB-Freigaben auf aktivierte Verschluesselung und Abweichungen. |
+| `audit/Test-SmbSigningConfiguration.ps1` | [ps1](FileServer/audit/Test-SmbSigningConfiguration.ps1) | [md](FileServer/audit/Test-SmbSigningConfiguration.md) | Prueft SMB-Signing-Einstellungen auf Server- und Clientseite. |
 
 #### [`provisioning/`](FileServer/provisioning/README.md)
 
@@ -258,11 +291,15 @@ Diese Skripte erstellen oder aendern Freigaben, Ordner, Quotas, File Screens, Sc
 | `provisioning/Set-FileShareProperties.ps1` | [ps1](FileServer/provisioning/Set-FileShareProperties.ps1) | [md](FileServer/provisioning/Set-FileShareProperties.md) | Aendert File Share Properties anhand definierter Vorgaben. |
 | `provisioning/Set-FolderOwnerFromCsv.ps1` | [ps1](FileServer/provisioning/Set-FolderOwnerFromCsv.ps1) | [md](FileServer/provisioning/Set-FolderOwnerFromCsv.md) | Aendert Folder Owner From CSV anhand definierter Vorgaben. |
 | `provisioning/Set-FsrmQuota.ps1` | [ps1](FileServer/provisioning/Set-FsrmQuota.ps1) | [md](FileServer/provisioning/Set-FsrmQuota.md) | Aendert FSRM Quota anhand definierter Vorgaben. |
-| `provisioning/New-DfsNamespace.ps1` | – | – | Legt einen neuen DFS-Namespace nach definierten Standardvorgaben an. |
-| `provisioning/Add-DfsNamespaceFolder.ps1` | – | – | Fuegt einem bestehenden DFS-Namespace einen Ordner mit Zielen hinzu. |
-| `provisioning/Enable-AccessBasedEnumeration.ps1` | – | – | Aktiviert Access-Based Enumeration auf einer oder mehreren SMB-Freigaben. |
-| `provisioning/Set-NtfsPermission.ps1` | – | – | Setzt NTFS-Berechtigungen auf einem Ordner vollstaendig nach definierten Vorgaben (ueberschreibend). |
-| `provisioning/Enable-FileServerDeduplication.ps1` | – | – | Aktiviert Dateideduplizierung auf einem Volume mit optimierten Einstellungen fuer den jeweiligen Verwendungszweck. |
+| `provisioning/New-DfsNamespace.ps1` | [ps1](FileServer/provisioning/New-DfsNamespace.ps1) | [md](FileServer/provisioning/New-DfsNamespace.md) | Legt einen neuen DFS-Namespace nach definierten Standardvorgaben an. |
+| `provisioning/Add-DfsNamespaceFolder.ps1` | [ps1](FileServer/provisioning/Add-DfsNamespaceFolder.ps1) | [md](FileServer/provisioning/Add-DfsNamespaceFolder.md) | Fuegt einem bestehenden DFS-Namespace einen Ordner mit Zielen hinzu. |
+| `provisioning/Enable-AccessBasedEnumeration.ps1` | [ps1](FileServer/provisioning/Enable-AccessBasedEnumeration.ps1) | [md](FileServer/provisioning/Enable-AccessBasedEnumeration.md) | Aktiviert Access-Based Enumeration auf einer oder mehreren SMB-Freigaben. |
+| `provisioning/Set-NtfsPermission.ps1` | [ps1](FileServer/provisioning/Set-NtfsPermission.ps1) | [md](FileServer/provisioning/Set-NtfsPermission.md) | Setzt NTFS-Berechtigungen auf einem Ordner vollstaendig nach definierten Vorgaben (ueberschreibend). |
+| `provisioning/Enable-FileServerDeduplication.ps1` | [ps1](FileServer/provisioning/Enable-FileServerDeduplication.ps1) | [md](FileServer/provisioning/Enable-FileServerDeduplication.md) | Aktiviert Dateideduplizierung auf einem Volume mit optimierten Einstellungen fuer den jeweiligen Verwendungszweck. |
+| `provisioning/Add-DfsReplicationMember.ps1` | [ps1](FileServer/provisioning/Add-DfsReplicationMember.ps1) | [md](FileServer/provisioning/Add-DfsReplicationMember.md) | Fuegt einer DFS-Replikationsgruppe ein Mitglied hinzu. |
+| `provisioning/New-DfsReplicationGroup.ps1` | [ps1](FileServer/provisioning/New-DfsReplicationGroup.ps1) | [md](FileServer/provisioning/New-DfsReplicationGroup.md) | Legt eine DFS-Replikationsgruppe mit Mitgliedern und Topologie an. |
+| `provisioning/New-FsrmFileScreenTemplate.ps1` | [ps1](FileServer/provisioning/New-FsrmFileScreenTemplate.ps1) | [md](FileServer/provisioning/New-FsrmFileScreenTemplate.md) | Erstellt eine FSRM File-Screen-Vorlage nach Standardvorgaben. |
+| `provisioning/Set-SmbShareEncryption.ps1` | [ps1](FileServer/provisioning/Set-SmbShareEncryption.ps1) | [md](FileServer/provisioning/Set-SmbShareEncryption.md) | Aktiviert oder deaktiviert SMB-Verschluesselung fuer definierte Freigaben. |
 
 #### [`maintenance/`](FileServer/maintenance/README.md)
 
@@ -281,10 +318,15 @@ Diese Skripte bereinigen, archivieren oder entfernen Dateiserver-Ressourcen. Sie
 | `maintenance/Remove-FsrmQuota.ps1` | [ps1](FileServer/maintenance/Remove-FsrmQuota.ps1) | [md](FileServer/maintenance/Remove-FsrmQuota.md) | Entfernt FSRM Quota kontrolliert nach Freigabe oder Rueckbauplan. |
 | `maintenance/Remove-HomeDirectory.ps1` | [ps1](FileServer/maintenance/Remove-HomeDirectory.ps1) | [md](FileServer/maintenance/Remove-HomeDirectory.md) | Entfernt Home Directory kontrolliert nach Freigabe oder Rueckbauplan. |
 | `maintenance/Remove-NtfsPermission.ps1` | [ps1](FileServer/maintenance/Remove-NtfsPermission.ps1) | [md](FileServer/maintenance/Remove-NtfsPermission.md) | Entfernt NTFS Permission kontrolliert nach Freigabe oder Rueckbauplan. |
-| `maintenance/Move-HomeDirectory.ps1` | – | – | Verschiebt ein Home-Verzeichnis auf ein neues Zielvolume und passt den AD-Pfad entsprechend an. |
-| `maintenance/Repair-HomeDirectoryPermissions.ps1` | – | – | Stellt korrekte NTFS-Berechtigungen auf Home-Verzeichnissen nach Vorlage wieder her. |
-| `maintenance/Remove-FileServerStaleLocks.ps1` | – | – | Entfernt veraltete Dateisperren und verwaiste SMB-Handles auf dem Dateiserver kontrolliert. |
-| `maintenance/Invoke-FileServerOrphanedAclCleanup.ps1` | – | – | Entfernt ACEs, die auf geloeschte oder nicht mehr vorhandene Konten verweisen, kontrolliert aus NTFS-ACLs. |
+| `maintenance/Move-HomeDirectory.ps1` | [ps1](FileServer/maintenance/Move-HomeDirectory.ps1) | [md](FileServer/maintenance/Move-HomeDirectory.md) | Verschiebt ein Home-Verzeichnis auf ein neues Zielvolume und passt den AD-Pfad entsprechend an. |
+| `maintenance/Repair-HomeDirectoryPermissions.ps1` | [ps1](FileServer/maintenance/Repair-HomeDirectoryPermissions.ps1) | [md](FileServer/maintenance/Repair-HomeDirectoryPermissions.md) | Stellt korrekte NTFS-Berechtigungen auf Home-Verzeichnissen nach Vorlage wieder her. |
+| `maintenance/Remove-FileServerStaleLocks.ps1` | [ps1](FileServer/maintenance/Remove-FileServerStaleLocks.ps1) | [md](FileServer/maintenance/Remove-FileServerStaleLocks.md) | Entfernt veraltete Dateisperren und verwaiste SMB-Handles auf dem Dateiserver kontrolliert. |
+| `maintenance/Invoke-FileServerOrphanedAclCleanup.ps1` | [ps1](FileServer/maintenance/Invoke-FileServerOrphanedAclCleanup.ps1) | [md](FileServer/maintenance/Invoke-FileServerOrphanedAclCleanup.md) | Entfernt ACEs, die auf geloeschte oder nicht mehr vorhandene Konten verweisen, kontrolliert aus NTFS-ACLs. |
+| `maintenance/Archive-FileServerColdData.ps1` | [ps1](FileServer/maintenance/Archive-FileServerColdData.ps1) | [md](FileServer/maintenance/Archive-FileServerColdData.md) | Verschiebt alte Dateien nach definierten Regeln in ein Archivziel. |
+| `maintenance/Clear-FileServerRecycleBin.ps1` | [ps1](FileServer/maintenance/Clear-FileServerRecycleBin.ps1) | [md](FileServer/maintenance/Clear-FileServerRecycleBin.md) | Bereinigt Papierkorb- oder Archivbereiche nach Alter und Pfad. |
+| `maintenance/Invoke-FileShareMigration.ps1` | [ps1](FileServer/maintenance/Invoke-FileShareMigration.ps1) | [md](FileServer/maintenance/Invoke-FileShareMigration.md) | Migriert eine Freigabe mit Daten, ACLs und optionalem Abschlussbericht. |
+| `maintenance/Remove-EmptyFileServerFolders.ps1` | [ps1](FileServer/maintenance/Remove-EmptyFileServerFolders.ps1) | [md](FileServer/maintenance/Remove-EmptyFileServerFolders.md) | Entfernt leere Verzeichnisse nach Freigabe und definierten Regeln. |
+| `maintenance/Repair-DfsReplicationBacklog.ps1` | [ps1](FileServer/maintenance/Repair-DfsReplicationBacklog.ps1) | [md](FileServer/maintenance/Repair-DfsReplicationBacklog.md) | Fuehrt definierte Reparaturschritte bei DFSR-Rueckstand aus. |
 
 ### HyperV
 
@@ -304,8 +346,10 @@ Diese Skripte inventarisieren Hyper-V-Hosts, Cluster, virtuelle Maschinen, Switc
 | `documentation/Export-HyperVVirtualDiskInventory.ps1` | [ps1](HyperV/documentation/Export-HyperVVirtualDiskInventory.ps1) | [md](HyperV/documentation/Export-HyperVVirtualDiskInventory.md) | Inventarisiert virtuelle Datentraeger, Groessen und Speicherpfade. |
 | `documentation/Export-HyperVVirtualMachineInventory.ps1` | [ps1](HyperV/documentation/Export-HyperVVirtualMachineInventory.ps1) | [md](HyperV/documentation/Export-HyperVVirtualMachineInventory.md) | Dokumentiert virtuelle Maschinen, Generationen, Ressourcen und Status. |
 | `documentation/Export-HyperVVirtualSwitchInventory.ps1` | [ps1](HyperV/documentation/Export-HyperVVirtualSwitchInventory.ps1) | [md](HyperV/documentation/Export-HyperVVirtualSwitchInventory.md) | Dokumentiert virtuelle Switches, Uplinks, VLANs und Teams. |
-| `documentation/Export-HyperVNetworkAdapterInventory.ps1` | – | – | Liest virtuelle Netzwerkadapter, VLAN-Konfigurationen und Bandbreitenlimits aller VMs aus und erstellt einen Bericht. |
-| `documentation/Export-HyperVVmConfigurationReport.ps1` | – | – | Erstellt einen ausfuehrlichen Konfigurationsbericht zu einzelnen oder allen VMs eines Hosts. |
+| `documentation/Export-HyperVNetworkAdapterInventory.ps1` | [ps1](HyperV/documentation/Export-HyperVNetworkAdapterInventory.ps1) | [md](HyperV/documentation/Export-HyperVNetworkAdapterInventory.md) | Liest virtuelle Netzwerkadapter, VLAN-Konfigurationen und Bandbreitenlimits aller VMs aus und erstellt einen Bericht. |
+| `documentation/Export-HyperVVmConfigurationReport.ps1` | [ps1](HyperV/documentation/Export-HyperVVmConfigurationReport.ps1) | [md](HyperV/documentation/Export-HyperVVmConfigurationReport.md) | Erstellt einen ausfuehrlichen Konfigurationsbericht zu einzelnen oder allen VMs eines Hosts. |
+| `documentation/Export-HyperVBackupReadinessReport.ps1` | [ps1](HyperV/documentation/Export-HyperVBackupReadinessReport.ps1) | [md](HyperV/documentation/Export-HyperVBackupReadinessReport.md) | Erstellt einen Bericht zu VM-Backupfaehigkeit, Checkpoints und Speicherpfaden. |
+| `documentation/Export-HyperVLiveMigrationConfiguration.ps1` | [ps1](HyperV/documentation/Export-HyperVLiveMigrationConfiguration.ps1) | [md](HyperV/documentation/Export-HyperVLiveMigrationConfiguration.md) | Dokumentiert Live-Migration-Einstellungen, Netzwerke und Authentifizierung. |
 
 #### [`audit/`](HyperV/audit/README.md)
 
@@ -322,10 +366,14 @@ Diese Skripte pruefen Hyper-V-Umgebungen auf Zustand, Kapazitaet und Risiken. Im
 | `audit/Test-HyperVVhdFragmentation.ps1` | [ps1](HyperV/audit/Test-HyperVVhdFragmentation.ps1) | [md](HyperV/audit/Test-HyperVVhdFragmentation.md) | Prueft virtuelle Datentraeger auf Fragmentierung und Optimierungsbedarf. |
 | `audit/Test-HyperVVirtualSwitch.ps1` | [ps1](HyperV/audit/Test-HyperVVirtualSwitch.ps1) | [md](HyperV/audit/Test-HyperVVirtualSwitch.md) | Prueft virtuelle Switches, VLANs und Adapterbindungen. |
 | `audit/Test-HyperVVmResourceAllocation.ps1` | [ps1](HyperV/audit/Test-HyperVVmResourceAllocation.ps1) | [md](HyperV/audit/Test-HyperVVmResourceAllocation.md) | Prueft CPU-, RAM- und Dynamic-Memory-Zuweisungen. |
-| `audit/Test-HyperVSecureBoot.ps1` | – | – | Prueft, ob Secure Boot bei Generation-2-VMs korrekt aktiviert und konfiguriert ist. |
-| `audit/Test-HyperVDynamicMemory.ps1` | – | – | Prueft Dynamic-Memory-Konfiguration und Speicherdruck auf VMs und Hosts. |
-| `audit/Test-HyperVNetworkQos.ps1` | – | – | Prueft QoS-Einstellungen (Bandbreitenlimits, Gewichtungen) auf virtuellen Netzwerkadaptern. |
-| `audit/Test-HyperVLiveMigrationReadiness.ps1` | – | – | Prueft Voraussetzungen fuer Live Migration auf Hosts und VMs (Netzwerk, Speicher, Kerberos). |
+| `audit/Test-HyperVSecureBoot.ps1` | [ps1](HyperV/audit/Test-HyperVSecureBoot.ps1) | [md](HyperV/audit/Test-HyperVSecureBoot.md) | Prueft, ob Secure Boot bei Generation-2-VMs korrekt aktiviert und konfiguriert ist. |
+| `audit/Test-HyperVDynamicMemory.ps1` | [ps1](HyperV/audit/Test-HyperVDynamicMemory.ps1) | [md](HyperV/audit/Test-HyperVDynamicMemory.md) | Prueft Dynamic-Memory-Konfiguration und Speicherdruck auf VMs und Hosts. |
+| `audit/Test-HyperVNetworkQos.ps1` | [ps1](HyperV/audit/Test-HyperVNetworkQos.ps1) | [md](HyperV/audit/Test-HyperVNetworkQos.md) | Prueft QoS-Einstellungen (Bandbreitenlimits, Gewichtungen) auf virtuellen Netzwerkadaptern. |
+| `audit/Test-HyperVLiveMigrationReadiness.ps1` | [ps1](HyperV/audit/Test-HyperVLiveMigrationReadiness.ps1) | [md](HyperV/audit/Test-HyperVLiveMigrationReadiness.md) | Prueft Voraussetzungen fuer Live Migration auf Hosts und VMs (Netzwerk, Speicher, Kerberos). |
+| `audit/Test-HyperVBackupAge.ps1` | [ps1](HyperV/audit/Test-HyperVBackupAge.ps1) | [md](HyperV/audit/Test-HyperVBackupAge.md) | Prueft VM-Backups oder Exportziele auf Alter und Vollstaendigkeit. |
+| `audit/Test-HyperVClusterSharedVolume.ps1` | [ps1](HyperV/audit/Test-HyperVClusterSharedVolume.ps1) | [md](HyperV/audit/Test-HyperVClusterSharedVolume.md) | Prueft CSV-Zustand, freie Kapazitaet und umgeleitete Zugriffe. |
+| `audit/Test-HyperVOrphanedVirtualDisks.ps1` | [ps1](HyperV/audit/Test-HyperVOrphanedVirtualDisks.ps1) | [md](HyperV/audit/Test-HyperVOrphanedVirtualDisks.md) | Findet VHD- und VHDX-Dateien ohne zugeordnete virtuelle Maschine. |
+| `audit/Test-HyperVReplicationFailoverReadiness.ps1` | [ps1](HyperV/audit/Test-HyperVReplicationFailoverReadiness.ps1) | [md](HyperV/audit/Test-HyperVReplicationFailoverReadiness.md) | Prueft Voraussetzungen fuer geplanten oder Test-Failover replizierter VMs. |
 
 #### [`provisioning/`](HyperV/provisioning/README.md)
 
@@ -347,11 +395,15 @@ Diese Skripte bauen oder aendern Hyper-V-Ressourcen wie VMs, Switches, Datentrae
 | `provisioning/Set-HyperVVmNetwork.ps1` | [ps1](HyperV/provisioning/Set-HyperVVmNetwork.ps1) | [md](HyperV/provisioning/Set-HyperVVmNetwork.md) | Konfiguriert Netzwerkanbindung und VLANs fuer VMs. |
 | `provisioning/Set-HyperVVmResources.ps1` | [ps1](HyperV/provisioning/Set-HyperVVmResources.ps1) | [md](HyperV/provisioning/Set-HyperVVmResources.md) | Aendert CPU-, RAM- und Dynamic-Memory-Einstellungen von VMs. |
 | `provisioning/Set-HyperVVmStartupOrder.ps1` | [ps1](HyperV/provisioning/Set-HyperVVmStartupOrder.ps1) | [md](HyperV/provisioning/Set-HyperVVmStartupOrder.md) | Setzt Startreihenfolge und Startverzoegerungen fuer VMs. |
-| `provisioning/Set-HyperVCheckpointType.ps1` | – | – | Setzt den Checkpoint-Typ (Standard oder Produktion) fuer eine oder mehrere VMs. |
-| `provisioning/New-HyperVVlanConfiguration.ps1` | – | – | Konfiguriert VLAN-IDs und Trunk-Einstellungen auf virtuellen Netzwerkadaptern. |
-| `provisioning/Set-HyperVHostSettings.ps1` | – | – | Setzt Host-weite Standardpfade fuer VMs, virtuelle Datentraeger und Snapshots. |
-| `provisioning/Enable-HyperVDynamicMemory.ps1` | – | – | Aktiviert Dynamic Memory auf einer VM mit definierten Minimum-, Maximum- und Pufferwerten. |
-| `provisioning/New-HyperVVmFromTemplate.ps1` | – | – | Erstellt eine neue VM aus einem gesysprepped Referenzimage oder einer VHDX-Vorlage. |
+| `provisioning/Set-HyperVCheckpointType.ps1` | [ps1](HyperV/provisioning/Set-HyperVCheckpointType.ps1) | [md](HyperV/provisioning/Set-HyperVCheckpointType.md) | Setzt den Checkpoint-Typ (Standard oder Produktion) fuer eine oder mehrere VMs. |
+| `provisioning/New-HyperVVlanConfiguration.ps1` | [ps1](HyperV/provisioning/New-HyperVVlanConfiguration.ps1) | [md](HyperV/provisioning/New-HyperVVlanConfiguration.md) | Konfiguriert VLAN-IDs und Trunk-Einstellungen auf virtuellen Netzwerkadaptern. |
+| `provisioning/Set-HyperVHostSettings.ps1` | [ps1](HyperV/provisioning/Set-HyperVHostSettings.ps1) | [md](HyperV/provisioning/Set-HyperVHostSettings.md) | Setzt Host-weite Standardpfade fuer VMs, virtuelle Datentraeger und Snapshots. |
+| `provisioning/Enable-HyperVDynamicMemory.ps1` | [ps1](HyperV/provisioning/Enable-HyperVDynamicMemory.ps1) | [md](HyperV/provisioning/Enable-HyperVDynamicMemory.md) | Aktiviert Dynamic Memory auf einer VM mit definierten Minimum-, Maximum- und Pufferwerten. |
+| `provisioning/New-HyperVVmFromTemplate.ps1` | [ps1](HyperV/provisioning/New-HyperVVmFromTemplate.ps1) | [md](HyperV/provisioning/New-HyperVVmFromTemplate.md) | Erstellt eine neue VM aus einem gesysprepped Referenzimage oder einer VHDX-Vorlage. |
+| `provisioning/Enable-HyperVHostReplication.ps1` | [ps1](HyperV/provisioning/Enable-HyperVHostReplication.ps1) | [md](HyperV/provisioning/Enable-HyperVHostReplication.md) | Aktiviert Host-weite Hyper-V-Replikationseinstellungen. |
+| `provisioning/New-HyperVExternalSwitch.ps1` | [ps1](HyperV/provisioning/New-HyperVExternalSwitch.ps1) | [md](HyperV/provisioning/New-HyperVExternalSwitch.md) | Erstellt einen externen virtuellen Switch mit Uplink und Management-Option. |
+| `provisioning/Set-HyperVLiveMigrationSettings.ps1` | [ps1](HyperV/provisioning/Set-HyperVLiveMigrationSettings.ps1) | [md](HyperV/provisioning/Set-HyperVLiveMigrationSettings.md) | Konfiguriert Live-Migration-Netzwerke, Authentifizierung und Limits. |
+| `provisioning/Set-HyperVVmAutomaticAction.ps1` | [ps1](HyperV/provisioning/Set-HyperVVmAutomaticAction.ps1) | [md](HyperV/provisioning/Set-HyperVVmAutomaticAction.md) | Setzt automatische Start- und Stoppaktionen fuer virtuelle Maschinen. |
 
 #### [`maintenance/`](HyperV/maintenance/README.md)
 
@@ -375,9 +427,13 @@ Diese Skripte unterstuetzen den laufenden VM-Betrieb, Backup, Restore, Optimieru
 | `maintenance/Restart-HyperVVirtualMachineIfStopped.ps1` | [ps1](HyperV/maintenance/Restart-HyperVVirtualMachineIfStopped.ps1) | [md](HyperV/maintenance/Restart-HyperVVirtualMachineIfStopped.md) | Startet gestoppte virtuelle Maschinen nach definierten Kriterien neu. |
 | `maintenance/Restore-HyperVCheckpoint.ps1` | [ps1](HyperV/maintenance/Restore-HyperVCheckpoint.ps1) | [md](HyperV/maintenance/Restore-HyperVCheckpoint.md) | Stellt einen angegebenen Hyper-V-Checkpoint wieder her. |
 | `maintenance/Update-HyperVIntegrationServices.ps1` | [ps1](HyperV/maintenance/Update-HyperVIntegrationServices.ps1) | [md](HyperV/maintenance/Update-HyperVIntegrationServices.md) | Aktualisiert Integrationskomponenten in unterstuetzten Gastumgebungen. |
-| `maintenance/Move-HyperVVirtualMachine.ps1` | – | – | Fuehrt eine Live Migration einer laufenden VM auf einen anderen Hyper-V-Host durch. |
-| `maintenance/Start-HyperVVirtualMachine.ps1` | – | – | Startet eine oder mehrere virtuelle Maschinen kontrolliert nach definierten Vorgaben. |
-| `maintenance/Stop-HyperVVirtualMachine.ps1` | – | – | Faehrt eine oder mehrere virtuelle Maschinen kontrolliert herunter (Save, Shutdown oder Turn Off). |
+| `maintenance/Move-HyperVVirtualMachine.ps1` | [ps1](HyperV/maintenance/Move-HyperVVirtualMachine.ps1) | [md](HyperV/maintenance/Move-HyperVVirtualMachine.md) | Fuehrt eine Live Migration einer laufenden VM auf einen anderen Hyper-V-Host durch. |
+| `maintenance/Start-HyperVVirtualMachine.ps1` | [ps1](HyperV/maintenance/Start-HyperVVirtualMachine.ps1) | [md](HyperV/maintenance/Start-HyperVVirtualMachine.md) | Startet eine oder mehrere virtuelle Maschinen kontrolliert nach definierten Vorgaben. |
+| `maintenance/Stop-HyperVVirtualMachine.ps1` | [ps1](HyperV/maintenance/Stop-HyperVVirtualMachine.ps1) | [md](HyperV/maintenance/Stop-HyperVVirtualMachine.md) | Faehrt eine oder mehrere virtuelle Maschinen kontrolliert herunter (Save, Shutdown oder Turn Off). |
+| `maintenance/Invoke-HyperVReplicaFailover.ps1` | [ps1](HyperV/maintenance/Invoke-HyperVReplicaFailover.ps1) | [md](HyperV/maintenance/Invoke-HyperVReplicaFailover.md) | Fuehrt einen geplanten oder ungeplanten Failover fuer replizierte VMs aus. |
+| `maintenance/Invoke-HyperVReplicaTestFailover.ps1` | [ps1](HyperV/maintenance/Invoke-HyperVReplicaTestFailover.ps1) | [md](HyperV/maintenance/Invoke-HyperVReplicaTestFailover.md) | Startet einen kontrollierten Test-Failover fuer replizierte VMs. |
+| `maintenance/Remove-HyperVOrphanedVirtualDisk.ps1` | [ps1](HyperV/maintenance/Remove-HyperVOrphanedVirtualDisk.ps1) | [md](HyperV/maintenance/Remove-HyperVOrphanedVirtualDisk.md) | Entfernt verwaiste virtuelle Datentraeger nach Freigabe. |
+| `maintenance/Restore-HyperVVirtualMachineBackup.ps1` | [ps1](HyperV/maintenance/Restore-HyperVVirtualMachineBackup.ps1) | [md](HyperV/maintenance/Restore-HyperVVirtualMachineBackup.md) | Importiert oder stellt eine VM aus einem Backup-Ziel wieder her. |
 
 ### PrintServer
 
@@ -395,8 +451,10 @@ Diese Skripte dokumentieren Drucker, Queues, Treiber, Ports und Berechtigungen. 
 | `documentation/Export-PrinterPortInventory.ps1` | [ps1](PrintServer/documentation/Export-PrinterPortInventory.ps1) | [md](PrintServer/documentation/Export-PrinterPortInventory.md) | Liest Printer Port Inventory aus und erstellt eine Dokumentation oder einen Bericht. |
 | `documentation/Export-PrintQueueInventory.ps1` | [ps1](PrintServer/documentation/Export-PrintQueueInventory.ps1) | [md](PrintServer/documentation/Export-PrintQueueInventory.md) | Liest Print Queue Inventory aus und erstellt eine Dokumentation oder einen Bericht. |
 | `documentation/Export-WindowsPrintServerAudit.ps1` | [ps1](PrintServer/documentation/Export-WindowsPrintServerAudit.ps1) | [md](PrintServer/documentation/Export-WindowsPrintServerAudit.md) | Liest Windows Print Server Audit aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-PrintServerConfiguration.ps1` | – | – | Liest die Gesamtkonfiguration des Druckservers (Rollen, Dienste, Freigaben) aus und erstellt einen Bericht. |
-| `documentation/Export-PrintJobHistory.ps1` | – | – | Liest das Druckauftrags-Ereignisprotokoll aus und erstellt eine historische Uebersicht nach Drucker oder Benutzer. |
+| `documentation/Export-PrintServerConfiguration.ps1` | [ps1](PrintServer/documentation/Export-PrintServerConfiguration.ps1) | [md](PrintServer/documentation/Export-PrintServerConfiguration.md) | Liest die Gesamtkonfiguration des Druckservers (Rollen, Dienste, Freigaben) aus und erstellt einen Bericht. |
+| `documentation/Export-PrintJobHistory.ps1` | [ps1](PrintServer/documentation/Export-PrintJobHistory.ps1) | [md](PrintServer/documentation/Export-PrintJobHistory.md) | Liest das Druckauftrags-Ereignisprotokoll aus und erstellt eine historische Uebersicht nach Drucker oder Benutzer. |
+| `documentation/Export-PrinterGpoDeploymentReport.ps1` | [ps1](PrintServer/documentation/Export-PrinterGpoDeploymentReport.ps1) | [md](PrintServer/documentation/Export-PrinterGpoDeploymentReport.md) | Dokumentiert GPO- oder Gruppen-basierte Druckerzuweisungen. |
+| `documentation/Export-PrintServerMigrationPackage.ps1` | [ps1](PrintServer/documentation/Export-PrintServerMigrationPackage.ps1) | [md](PrintServer/documentation/Export-PrintServerMigrationPackage.md) | Exportiert Druckserverkonfiguration fuer Migration oder Wiederherstellung. |
 
 #### [`audit/`](PrintServer/audit/README.md)
 
@@ -411,8 +469,11 @@ Diese Skripte pruefen Druckserver und Clients auf Erreichbarkeit, Sicherheit und
 | `audit/Test-PrintQueueHealth.ps1` | [ps1](PrintServer/audit/Test-PrintQueueHealth.ps1) | [md](PrintServer/audit/Test-PrintQueueHealth.md) | Prueft Print Queue Health auf Zustand, Abweichungen oder Risiken. |
 | `audit/Test-PrintSpoolerService.ps1` | [ps1](PrintServer/audit/Test-PrintSpoolerService.ps1) | [md](PrintServer/audit/Test-PrintSpoolerService.md) | Prueft Print Spooler Service auf Zustand, Abweichungen oder Risiken. |
 | `audit/Test-WindowsPrintServerClient.ps1` | [ps1](PrintServer/audit/Test-WindowsPrintServerClient.ps1) | [md](PrintServer/audit/Test-WindowsPrintServerClient.md) | Prueft Windows Print Server Client auf Zustand, Abweichungen oder Risiken. |
-| `audit/Test-PrinterDriverSignature.ps1` | – | – | Prueft, ob installierte Druckertreiber gueltige digitale Signaturen besitzen. |
-| `audit/Test-PrintSpoolerEventLog.ps1` | – | – | Wertet das Spooler-Ereignisprotokoll auf Fehler, Abstuerze und wiederkehrende Probleme aus. |
+| `audit/Test-PrinterDriverSignature.ps1` | [ps1](PrintServer/audit/Test-PrinterDriverSignature.ps1) | [md](PrintServer/audit/Test-PrinterDriverSignature.md) | Prueft, ob installierte Druckertreiber gueltige digitale Signaturen besitzen. |
+| `audit/Test-PrintSpoolerEventLog.ps1` | [ps1](PrintServer/audit/Test-PrintSpoolerEventLog.ps1) | [md](PrintServer/audit/Test-PrintSpoolerEventLog.md) | Wertet das Spooler-Ereignisprotokoll auf Fehler, Abstuerze und wiederkehrende Probleme aus. |
+| `audit/Test-PrinterDriverIsolation.ps1` | [ps1](PrintServer/audit/Test-PrinterDriverIsolation.ps1) | [md](PrintServer/audit/Test-PrinterDriverIsolation.md) | Prueft Treiberisolation und potenziell riskante Treibermodi. |
+| `audit/Test-PrinterPublishedInDirectory.ps1` | [ps1](PrintServer/audit/Test-PrinterPublishedInDirectory.ps1) | [md](PrintServer/audit/Test-PrinterPublishedInDirectory.md) | Prueft, ob freigegebene Drucker korrekt im Verzeichnis veroeffentlicht sind. |
+| `audit/Test-PrintNightmareMitigation.ps1` | [ps1](PrintServer/audit/Test-PrintNightmareMitigation.ps1) | [md](PrintServer/audit/Test-PrintNightmareMitigation.md) | Prueft Point-and-Print- und Treiberinstallationsrichtlinien auf bekannte Risiken. |
 
 #### [`provisioning/`](PrintServer/provisioning/README.md)
 
@@ -431,9 +492,12 @@ Diese Skripte legen Drucker, Ports, Treiber, Queues, Freigaben und Berechtigunge
 | `provisioning/Set-PrinterPort.ps1` | [ps1](PrintServer/provisioning/Set-PrinterPort.ps1) | [md](PrintServer/provisioning/Set-PrinterPort.md) | Aendert Printer Port anhand definierter Vorgaben. |
 | `provisioning/Set-PrinterProperties.ps1` | [ps1](PrintServer/provisioning/Set-PrinterProperties.ps1) | [md](PrintServer/provisioning/Set-PrinterProperties.md) | Aendert Printer Properties anhand definierter Vorgaben. |
 | `provisioning/Set-PrintQueueProperties.ps1` | [ps1](PrintServer/provisioning/Set-PrintQueueProperties.ps1) | [md](PrintServer/provisioning/Set-PrintQueueProperties.md) | Aendert Print Queue Properties anhand definierter Vorgaben. |
-| `provisioning/New-PrintServer.ps1` | – | – | Installiert und konfiguriert die Druckserver-Rolle nach definierten Standardvorgaben. |
-| `provisioning/Add-PrinterByAdGroup.ps1` | – | – | Verbindet Drucker mit AD-Sicherheitsgruppen und setzt Berechtigungen nach Gruppenmitgliedschaft. |
-| `provisioning/Set-PrinterLocation.ps1` | – | – | Setzt den Standort-Kommentar eines Druckers fuer Verzeichnis- und Suchdienste. |
+| `provisioning/New-PrintServer.ps1` | [ps1](PrintServer/provisioning/New-PrintServer.ps1) | [md](PrintServer/provisioning/New-PrintServer.md) | Installiert und konfiguriert die Druckserver-Rolle nach definierten Standardvorgaben. |
+| `provisioning/Add-PrinterByAdGroup.ps1` | [ps1](PrintServer/provisioning/Add-PrinterByAdGroup.ps1) | [md](PrintServer/provisioning/Add-PrinterByAdGroup.md) | Verbindet Drucker mit AD-Sicherheitsgruppen und setzt Berechtigungen nach Gruppenmitgliedschaft. |
+| `provisioning/Set-PrinterLocation.ps1` | [ps1](PrintServer/provisioning/Set-PrinterLocation.ps1) | [md](PrintServer/provisioning/Set-PrinterLocation.md) | Setzt den Standort-Kommentar eines Druckers fuer Verzeichnis- und Suchdienste. |
+| `provisioning/Import-PrintServerMigrationPackage.ps1` | [ps1](PrintServer/provisioning/Import-PrintServerMigrationPackage.ps1) | [md](PrintServer/provisioning/Import-PrintServerMigrationPackage.md) | Importiert eine zuvor exportierte Druckserverkonfiguration. |
+| `provisioning/Publish-PrinterToDirectory.ps1` | [ps1](PrintServer/provisioning/Publish-PrinterToDirectory.ps1) | [md](PrintServer/provisioning/Publish-PrinterToDirectory.md) | Veroeffentlicht Drucker kontrolliert im Verzeichnisdienst. |
+| `provisioning/Set-PrinterDriverIsolation.ps1` | [ps1](PrintServer/provisioning/Set-PrinterDriverIsolation.ps1) | [md](PrintServer/provisioning/Set-PrinterDriverIsolation.md) | Setzt Treiberisolation fuer definierte Druckertreiber. |
 
 #### [`maintenance/`](PrintServer/maintenance/README.md)
 
@@ -453,7 +517,11 @@ Diese Skripte halten Druckserver sauber und betriebsbereit. Sie leeren Queues, e
 | `maintenance/Remove-UnusedPrintDrivers.ps1` | [ps1](PrintServer/maintenance/Remove-UnusedPrintDrivers.ps1) | [md](PrintServer/maintenance/Remove-UnusedPrintDrivers.md) | Entfernt Unused Print Drivers kontrolliert nach Freigabe oder Rueckbauplan. |
 | `maintenance/Restart-PrinterQueue.ps1` | [ps1](PrintServer/maintenance/Restart-PrinterQueue.ps1) | [md](PrintServer/maintenance/Restart-PrinterQueue.md) | Startet Printer Queue kontrolliert neu. |
 | `maintenance/Restart-PrintSpoolerSafely.ps1` | [ps1](PrintServer/maintenance/Restart-PrintSpoolerSafely.ps1) | [md](PrintServer/maintenance/Restart-PrintSpoolerSafely.md) | Startet Print Spooler Safely kontrolliert neu. |
-| `maintenance/Invoke-PrintServerMaintenance.ps1` | – | – | Fuehrt eine gebuendelte Druckserver-Wartungsroutine aus (Queue-Bereinigung, Treiberpruefung, Spooler-Check). |
+| `maintenance/Invoke-PrintServerMaintenance.ps1` | [ps1](PrintServer/maintenance/Invoke-PrintServerMaintenance.ps1) | [md](PrintServer/maintenance/Invoke-PrintServerMaintenance.md) | Fuehrt eine gebuendelte Druckserver-Wartungsroutine aus (Queue-Bereinigung, Treiberpruefung, Spooler-Check). |
+| `maintenance/Backup-PrintServerConfiguration.ps1` | [ps1](PrintServer/maintenance/Backup-PrintServerConfiguration.ps1) | [md](PrintServer/maintenance/Backup-PrintServerConfiguration.md) | Sichert Druckserverkonfiguration fuer Migration oder Rueckfall. |
+| `maintenance/Clear-PrintSpoolerFiles.ps1` | [ps1](PrintServer/maintenance/Clear-PrintSpoolerFiles.ps1) | [md](PrintServer/maintenance/Clear-PrintSpoolerFiles.md) | Bereinigt Spooler-Dateien nach kontrolliertem Stopp des Dienstes. |
+| `maintenance/Remove-StalePrinterQueues.ps1` | [ps1](PrintServer/maintenance/Remove-StalePrinterQueues.ps1) | [md](PrintServer/maintenance/Remove-StalePrinterQueues.md) | Entfernt nicht mehr verwendete Warteschlangen nach definierten Kriterien. |
+| `maintenance/Restore-PrintServerConfiguration.ps1` | [ps1](PrintServer/maintenance/Restore-PrintServerConfiguration.ps1) | [md](PrintServer/maintenance/Restore-PrintServerConfiguration.md) | Stellt Druckserverkonfiguration aus einer Sicherung wieder her. |
 
 ### VPN
 
@@ -474,9 +542,12 @@ Diese Skripte dokumentieren RRAS, NPS, Zertifikate, Clientprofile, Adresspools, 
 | `documentation/Export-VpnUserAccessReport.ps1` | [ps1](VPN/documentation/Export-VpnUserAccessReport.ps1) | [md](VPN/documentation/Export-VpnUserAccessReport.md) | Liest VPN User Access Report aus und erstellt eine Dokumentation oder einen Bericht. |
 | `documentation/Export-VpnUserGroupInventory.ps1` | [ps1](VPN/documentation/Export-VpnUserGroupInventory.ps1) | [md](VPN/documentation/Export-VpnUserGroupInventory.md) | Liest VPN User Group Inventory aus und erstellt eine Dokumentation oder einen Bericht. |
 | `documentation/Export-WindowsVpnAudit.ps1` | [ps1](VPN/documentation/Export-WindowsVpnAudit.ps1) | [md](VPN/documentation/Export-WindowsVpnAudit.md) | Liest Windows VPN Audit aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-VpnActiveSessionReport.ps1` | – | – | Liest aktuell aktive VPN-Verbindungen mit Benutzer, IP und Dauer aus und erstellt einen Bericht. |
-| `documentation/Export-VpnConnectionLog.ps1` | – | – | Wertet RRAS-Verbindungslogs aus und erstellt eine historische Uebersicht nach Benutzer und Zeitraum. |
-| `documentation/Export-RrasRouteInventory.ps1` | – | – | Liest die RRAS-Routingtabelle und statische Routen aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-VpnActiveSessionReport.ps1` | [ps1](VPN/documentation/Export-VpnActiveSessionReport.ps1) | [md](VPN/documentation/Export-VpnActiveSessionReport.md) | Liest aktuell aktive VPN-Verbindungen mit Benutzer, IP und Dauer aus und erstellt einen Bericht. |
+| `documentation/Export-VpnConnectionLog.ps1` | [ps1](VPN/documentation/Export-VpnConnectionLog.ps1) | [md](VPN/documentation/Export-VpnConnectionLog.md) | Wertet RRAS-Verbindungslogs aus und erstellt eine historische Uebersicht nach Benutzer und Zeitraum. |
+| `documentation/Export-RrasRouteInventory.ps1` | [ps1](VPN/documentation/Export-RrasRouteInventory.ps1) | [md](VPN/documentation/Export-RrasRouteInventory.md) | Liest die RRAS-Routingtabelle und statische Routen aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-NpsAccountingReport.ps1` | [ps1](VPN/documentation/Export-NpsAccountingReport.ps1) | [md](VPN/documentation/Export-NpsAccountingReport.md) | Erstellt Bericht aus NPS-Accounting-Daten nach Zeitraum und Benutzer. |
+| `documentation/Export-NpsRadiusClientInventory.ps1` | [ps1](VPN/documentation/Export-NpsRadiusClientInventory.ps1) | [md](VPN/documentation/Export-NpsRadiusClientInventory.md) | Liest RADIUS-Clients und Shared-Secret-Metadaten ohne Geheimniswerte aus. |
+| `documentation/Export-VpnMfaConfiguration.ps1` | [ps1](VPN/documentation/Export-VpnMfaConfiguration.ps1) | [md](VPN/documentation/Export-VpnMfaConfiguration.md) | Dokumentiert NPS/MFA-Erweiterung und relevante Richtlinien. |
 
 #### [`audit/`](VPN/audit/README.md)
 
@@ -492,9 +563,13 @@ Diese Skripte pruefen VPN- und Remotezugriffskomponenten auf Funktion und Sicher
 | `audit/Test-VpnNpsPolicy.ps1` | [ps1](VPN/audit/Test-VpnNpsPolicy.ps1) | [md](VPN/audit/Test-VpnNpsPolicy.md) | Prueft VPN NPS Policy auf Zustand, Abweichungen oder Risiken. |
 | `audit/Test-VpnRoutingConfiguration.ps1` | [ps1](VPN/audit/Test-VpnRoutingConfiguration.ps1) | [md](VPN/audit/Test-VpnRoutingConfiguration.md) | Prueft VPN Routing Configuration auf Zustand, Abweichungen oder Risiken. |
 | `audit/Test-WindowsVpnConfiguration.ps1` | [ps1](VPN/audit/Test-WindowsVpnConfiguration.ps1) | [md](VPN/audit/Test-WindowsVpnConfiguration.md) | Prueft Windows VPN Configuration auf Zustand, Abweichungen oder Risiken. |
-| `audit/Test-VpnTunnelHealth.ps1` | – | – | Prueft aktive VPN-Tunnel auf Verbindungsstatus, Protokoll und Fehlerraten. |
-| `audit/Test-VpnActiveSessions.ps1` | – | – | Prueft aktive VPN-Verbindungen auf Anzahl, Alter und ungewoehnliche Quellen. |
-| `audit/Test-NpsConnectionRequestPolicy.ps1` | – | – | Prueft NPS-Verbindungsanforderungsrichtlinien auf Vollstaendigkeit und Sicherheitskonfiguration. |
+| `audit/Test-VpnTunnelHealth.ps1` | [ps1](VPN/audit/Test-VpnTunnelHealth.ps1) | [md](VPN/audit/Test-VpnTunnelHealth.md) | Prueft aktive VPN-Tunnel auf Verbindungsstatus, Protokoll und Fehlerraten. |
+| `audit/Test-VpnActiveSessions.ps1` | [ps1](VPN/audit/Test-VpnActiveSessions.ps1) | [md](VPN/audit/Test-VpnActiveSessions.md) | Prueft aktive VPN-Verbindungen auf Anzahl, Alter und ungewoehnliche Quellen. |
+| `audit/Test-NpsConnectionRequestPolicy.ps1` | [ps1](VPN/audit/Test-NpsConnectionRequestPolicy.ps1) | [md](VPN/audit/Test-NpsConnectionRequestPolicy.md) | Prueft NPS-Verbindungsanforderungsrichtlinien auf Vollstaendigkeit und Sicherheitskonfiguration. |
+| `audit/Test-RrasAccountingConfiguration.ps1` | [ps1](VPN/audit/Test-RrasAccountingConfiguration.ps1) | [md](VPN/audit/Test-RrasAccountingConfiguration.md) | Prueft RRAS/NPS-Accounting auf Aktivierung, Ziel und Schreibbarkeit. |
+| `audit/Test-VpnCertificateChain.ps1` | [ps1](VPN/audit/Test-VpnCertificateChain.ps1) | [md](VPN/audit/Test-VpnCertificateChain.md) | Prueft Zertifikatkette, Sperrlisten und Vertrauensstellung fuer VPN-Zertifikate. |
+| `audit/Test-VpnEapTlsConfiguration.ps1` | [ps1](VPN/audit/Test-VpnEapTlsConfiguration.ps1) | [md](VPN/audit/Test-VpnEapTlsConfiguration.md) | Prueft EAP-TLS-Konfiguration, Zertifikatketten und Clientauthentifizierung. |
+| `audit/Test-VpnMfaExtension.ps1` | [ps1](VPN/audit/Test-VpnMfaExtension.ps1) | [md](VPN/audit/Test-VpnMfaExtension.md) | Prueft NPS MFA Extension, Registrierung und Ereignisprotokolle. |
 
 #### [`provisioning/`](VPN/provisioning/README.md)
 
@@ -517,9 +592,13 @@ Diese Skripte erstellen oder aendern VPN-Konfigurationen, Profile, Policies, Zer
 | `provisioning/Set-VpnConfiguration.ps1` | [ps1](VPN/provisioning/Set-VpnConfiguration.ps1) | [md](VPN/provisioning/Set-VpnConfiguration.md) | Aendert VPN Configuration anhand definierter Vorgaben. |
 | `provisioning/Set-VpnDnsSuffix.ps1` | [ps1](VPN/provisioning/Set-VpnDnsSuffix.ps1) | [md](VPN/provisioning/Set-VpnDnsSuffix.md) | Aendert VPN DNS Suffix anhand definierter Vorgaben. |
 | `provisioning/Set-VpnRoute.ps1` | [ps1](VPN/provisioning/Set-VpnRoute.ps1) | [md](VPN/provisioning/Set-VpnRoute.md) | Aendert VPN Route anhand definierter Vorgaben. |
-| `provisioning/Enable-VpnProtocol.ps1` | – | – | Aktiviert oder deaktiviert VPN-Protokolle (IKEv2, SSTP, L2TP) auf dem RRAS-Server. |
-| `provisioning/New-RrasServer.ps1` | – | – | Installiert und grundkonfiguriert RRAS als VPN-Server nach definierten Standardvorgaben. |
-| `provisioning/Set-VpnAuthenticationMethod.ps1` | – | – | Konfiguriert die Authentifizierungsmethoden (EAP, MS-CHAPv2, Zertifikat) fuer VPN-Verbindungen. |
+| `provisioning/Enable-VpnProtocol.ps1` | [ps1](VPN/provisioning/Enable-VpnProtocol.ps1) | [md](VPN/provisioning/Enable-VpnProtocol.md) | Aktiviert oder deaktiviert VPN-Protokolle (IKEv2, SSTP, L2TP) auf dem RRAS-Server. |
+| `provisioning/New-RrasServer.ps1` | [ps1](VPN/provisioning/New-RrasServer.ps1) | [md](VPN/provisioning/New-RrasServer.md) | Installiert und grundkonfiguriert RRAS als VPN-Server nach definierten Standardvorgaben. |
+| `provisioning/Set-VpnAuthenticationMethod.ps1` | [ps1](VPN/provisioning/Set-VpnAuthenticationMethod.ps1) | [md](VPN/provisioning/Set-VpnAuthenticationMethod.md) | Konfiguriert die Authentifizierungsmethoden (EAP, MS-CHAPv2, Zertifikat) fuer VPN-Verbindungen. |
+| `provisioning/New-NpsRadiusClient.ps1` | [ps1](VPN/provisioning/New-NpsRadiusClient.ps1) | [md](VPN/provisioning/New-NpsRadiusClient.md) | Legt einen RADIUS-Client mit Name, Adresse und Secret-Vorgabe an. |
+| `provisioning/Set-NpsAccounting.ps1` | [ps1](VPN/provisioning/Set-NpsAccounting.ps1) | [md](VPN/provisioning/Set-NpsAccounting.md) | Konfiguriert NPS-Accounting-Ziel, Format und Aufbewahrung. |
+| `provisioning/Set-VpnMfaExtension.ps1` | [ps1](VPN/provisioning/Set-VpnMfaExtension.ps1) | [md](VPN/provisioning/Set-VpnMfaExtension.md) | Konfiguriert die NPS MFA Extension fuer VPN-Anmeldungen. |
+| `provisioning/Set-VpnSplitTunneling.ps1` | [ps1](VPN/provisioning/Set-VpnSplitTunneling.ps1) | [md](VPN/provisioning/Set-VpnSplitTunneling.md) | Konfiguriert Split-Tunneling-Einstellungen fuer VPN-Profile. |
 
 #### [`maintenance/`](VPN/maintenance/README.md)
 
@@ -540,9 +619,12 @@ Diese Skripte bereinigen Sitzungen, Zertifikate, Richtlinien, Profile, Gruppen, 
 | `maintenance/Remove-VpnUserFromGroup.ps1` | [ps1](VPN/maintenance/Remove-VpnUserFromGroup.ps1) | [md](VPN/maintenance/Remove-VpnUserFromGroup.md) | Entfernt VPN User From Group kontrolliert nach Freigabe oder Rueckbauplan. |
 | `maintenance/Remove-VpnUserGroup.ps1` | [ps1](VPN/maintenance/Remove-VpnUserGroup.ps1) | [md](VPN/maintenance/Remove-VpnUserGroup.md) | Entfernt VPN User Group kontrolliert nach Freigabe oder Rueckbauplan. |
 | `maintenance/Rotate-VpnCertificates.ps1` | [ps1](VPN/maintenance/Rotate-VpnCertificates.ps1) | [md](VPN/maintenance/Rotate-VpnCertificates.md) | Wechselt VPN Certificates im Rahmen eines geplanten Rotationsprozesses. |
-| `maintenance/Invoke-VpnLogRotation.ps1` | – | – | Archiviert und rotiert RRAS-Verbindungslogs nach definierten Aufbewahrungsregeln. |
-| `maintenance/Reset-VpnUserSession.ps1` | – | – | Beendet eine aktive VPN-Sitzung eines Benutzers kontrolliert auf dem RRAS-Server. |
-| `maintenance/Rotate-NpsSharedSecret.ps1` | – | – | Rotiert den RADIUS-Shared-Secret zwischen NPS-Server und angebundenen Clients nach definierten Vorgaben. |
+| `maintenance/Invoke-VpnLogRotation.ps1` | [ps1](VPN/maintenance/Invoke-VpnLogRotation.ps1) | [md](VPN/maintenance/Invoke-VpnLogRotation.md) | Archiviert und rotiert RRAS-Verbindungslogs nach definierten Aufbewahrungsregeln. |
+| `maintenance/Reset-VpnUserSession.ps1` | [ps1](VPN/maintenance/Reset-VpnUserSession.ps1) | [md](VPN/maintenance/Reset-VpnUserSession.md) | Beendet eine aktive VPN-Sitzung eines Benutzers kontrolliert auf dem RRAS-Server. |
+| `maintenance/Rotate-NpsSharedSecret.ps1` | [ps1](VPN/maintenance/Rotate-NpsSharedSecret.ps1) | [md](VPN/maintenance/Rotate-NpsSharedSecret.md) | Rotiert den RADIUS-Shared-Secret zwischen NPS-Server und angebundenen Clients nach definierten Vorgaben. |
+| `maintenance/Clear-NpsAccountingLogs.ps1` | [ps1](VPN/maintenance/Clear-NpsAccountingLogs.ps1) | [md](VPN/maintenance/Clear-NpsAccountingLogs.md) | Bereinigt oder archiviert NPS-Accounting-Logs nach Regeln. |
+| `maintenance/Disable-VpnUserAccess.ps1` | [ps1](VPN/maintenance/Disable-VpnUserAccess.ps1) | [md](VPN/maintenance/Disable-VpnUserAccess.md) | Entzieht einem Benutzer kontrolliert den VPN-Zugriff. |
+| `maintenance/Remove-NpsRadiusClient.ps1` | [ps1](VPN/maintenance/Remove-NpsRadiusClient.ps1) | [md](VPN/maintenance/Remove-NpsRadiusClient.md) | Entfernt einen RADIUS-Client kontrolliert nach Freigabe. |
 
 ### WindowsServer
 
@@ -567,11 +649,20 @@ Diese Skripte lesen rollenuebergreifende Windows-Server-Konfigurationen aus. Sie
 | `documentation/Export-WindowsServiceConfiguration.ps1` | [ps1](WindowsServer/documentation/Export-WindowsServiceConfiguration.ps1) | [md](WindowsServer/documentation/Export-WindowsServiceConfiguration.md) | Liest Windows Service Configuration aus und erstellt eine Dokumentation oder einen Bericht. |
 | `documentation/Export-WindowsServiceInventory.ps1` | [ps1](WindowsServer/documentation/Export-WindowsServiceInventory.ps1) | [md](WindowsServer/documentation/Export-WindowsServiceInventory.md) | Liest Windows Service Inventory aus und erstellt eine Dokumentation oder einen Bericht. |
 | `documentation/Export-WindowsUpdatePolicy.ps1` | [ps1](WindowsServer/documentation/Export-WindowsUpdatePolicy.ps1) | [md](WindowsServer/documentation/Export-WindowsUpdatePolicy.md) | Liest Windows Update Policy aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-WindowsInstalledSoftwareInventory.ps1` | – | – | Liest installierte Software (MSI, Appx, Chocolatey) aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-WindowsHotfixInventory.ps1` | – | – | Liest installierte Windows-Updates und Hotfixes aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-WindowsNetworkConfiguration.ps1` | – | – | Liest Netzwerkadapter, IP-Konfigurationen und DNS-Eintraege aus und erstellt eine Dokumentation oder einen Bericht. |
-| `documentation/Export-WindowsRegistryBaseline.ps1` | – | – | Exportiert definierte Registry-Schluessel als Sicherheits- oder Konfigurationsbaseline. |
-| `documentation/Export-WindowsProcessInventory.ps1` | – | – | Liest laufende Prozesse mit Pfad, PID und Dienstkonto aus und erstellt eine Momentaufnahme. |
+| `documentation/Export-WindowsInstalledSoftwareInventory.ps1` | [ps1](WindowsServer/documentation/Export-WindowsInstalledSoftwareInventory.ps1) | [md](WindowsServer/documentation/Export-WindowsInstalledSoftwareInventory.md) | Liest installierte Software (MSI, Appx, Chocolatey) aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-WindowsHotfixInventory.ps1` | [ps1](WindowsServer/documentation/Export-WindowsHotfixInventory.ps1) | [md](WindowsServer/documentation/Export-WindowsHotfixInventory.md) | Liest installierte Windows-Updates und Hotfixes aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-WindowsNetworkConfiguration.ps1` | [ps1](WindowsServer/documentation/Export-WindowsNetworkConfiguration.ps1) | [md](WindowsServer/documentation/Export-WindowsNetworkConfiguration.md) | Liest Netzwerkadapter, IP-Konfigurationen und DNS-Eintraege aus und erstellt eine Dokumentation oder einen Bericht. |
+| `documentation/Export-WindowsRegistryBaseline.ps1` | [ps1](WindowsServer/documentation/Export-WindowsRegistryBaseline.ps1) | [md](WindowsServer/documentation/Export-WindowsRegistryBaseline.md) | Exportiert definierte Registry-Schluessel als Sicherheits- oder Konfigurationsbaseline. |
+| `documentation/Export-WindowsProcessInventory.ps1` | [ps1](WindowsServer/documentation/Export-WindowsProcessInventory.ps1) | [md](WindowsServer/documentation/Export-WindowsProcessInventory.md) | Liest laufende Prozesse mit Pfad, PID und Dienstkonto aus und erstellt eine Momentaufnahme. |
+| `documentation/Export-WindowsBackupStatus.ps1` | [ps1](WindowsServer/documentation/Export-WindowsBackupStatus.ps1) | [md](WindowsServer/documentation/Export-WindowsBackupStatus.md) | Liest Windows-Backup-Status, letzte Sicherungen und Zielinformationen aus. |
+| `documentation/Export-WindowsCertificateAuthorityConfiguration.ps1` | [ps1](WindowsServer/documentation/Export-WindowsCertificateAuthorityConfiguration.ps1) | [md](WindowsServer/documentation/Export-WindowsCertificateAuthorityConfiguration.md) | Liest AD-CS- beziehungsweise CA-Konfiguration, Templates, CRL- und AIA-Pfade aus. |
+| `documentation/Export-WindowsDhcpServerConfiguration.ps1` | [ps1](WindowsServer/documentation/Export-WindowsDhcpServerConfiguration.ps1) | [md](WindowsServer/documentation/Export-WindowsDhcpServerConfiguration.md) | Liest DHCP-Scopes, Optionen, Reservierungen und Failover-Konfigurationen aus. |
+| `documentation/Export-WindowsDnsServerConfiguration.ps1` | [ps1](WindowsServer/documentation/Export-WindowsDnsServerConfiguration.ps1) | [md](WindowsServer/documentation/Export-WindowsDnsServerConfiguration.md) | Liest DNS-Zonen, Forwarder, Scavenging und Servereinstellungen aus. |
+| `documentation/Export-WindowsIisConfiguration.ps1` | [ps1](WindowsServer/documentation/Export-WindowsIisConfiguration.ps1) | [md](WindowsServer/documentation/Export-WindowsIisConfiguration.md) | Liest IIS-Sites, App Pools, Bindings und Zertifikatsbindungen aus. |
+| `documentation/Export-WindowsLocalUserInventory.ps1` | [ps1](WindowsServer/documentation/Export-WindowsLocalUserInventory.ps1) | [md](WindowsServer/documentation/Export-WindowsLocalUserInventory.md) | Liest lokale Benutzerkonten, Status und Gruppenmitgliedschaften aus. |
+| `documentation/Export-WindowsTlsConfiguration.ps1` | [ps1](WindowsServer/documentation/Export-WindowsTlsConfiguration.ps1) | [md](WindowsServer/documentation/Export-WindowsTlsConfiguration.md) | Liest SCHANNEL-, TLS- und Cipher-Suite-Konfigurationen aus. |
+| `documentation/Export-WindowsVssWriterStatus.ps1` | [ps1](WindowsServer/documentation/Export-WindowsVssWriterStatus.ps1) | [md](WindowsServer/documentation/Export-WindowsVssWriterStatus.md) | Liest VSS-Writer-Zustaende und letzte Fehler fuer Backup-Reviews aus. |
+| `documentation/Export-WindowsWsusConfiguration.ps1` | [ps1](WindowsServer/documentation/Export-WindowsWsusConfiguration.ps1) | [md](WindowsServer/documentation/Export-WindowsWsusConfiguration.md) | Liest WSUS-Synchronisation, Produkte, Klassifizierungen und Zielgruppen aus. |
 
 #### [`audit/`](WindowsServer/audit/README.md)
 
@@ -593,15 +684,27 @@ Diese Skripte pruefen Windows Server auf Baseline-, Sicherheits- und Betriebsabw
 | `audit/Test-WindowsServiceState.ps1` | [ps1](WindowsServer/audit/Test-WindowsServiceState.ps1) | [md](WindowsServer/audit/Test-WindowsServiceState.md) | Prueft Windows Service State auf Zustand, Abweichungen oder Risiken. |
 | `audit/Test-WindowsTaskSchedulerHealth.ps1` | [ps1](WindowsServer/audit/Test-WindowsTaskSchedulerHealth.ps1) | [md](WindowsServer/audit/Test-WindowsTaskSchedulerHealth.md) | Prueft Windows Task Scheduler Health auf Zustand, Abweichungen oder Risiken. |
 | `audit/Test-WindowsUpdateCompliance.ps1` | [ps1](WindowsServer/audit/Test-WindowsUpdateCompliance.ps1) | [md](WindowsServer/audit/Test-WindowsUpdateCompliance.md) | Prueft Windows Update Compliance auf Zustand, Abweichungen oder Risiken. |
-| `audit/Test-WindowsBitLockerStatus.ps1` | – | – | Prueft den BitLocker-Verschluesselungsstatus aller Volumes und meldet unverschluesselte Laufwerke. |
-| `audit/Test-WindowsDefenderStatus.ps1` | – | – | Prueft Windows Defender/AV-Schutzstatus, Signaturen und Echtzeitschutz auf Servern. |
-| `audit/Test-WindowsSmb1Status.ps1` | – | – | Prueft, ob das unsichere SMB1-Protokoll server-weit aktiv ist. |
-| `audit/Test-WindowsAuditPolicy.ps1` | – | – | Prueft die konfigurierten Auditrichtlinien auf Vollstaendigkeit und Sicherheits-Baseline-Konformitaet. |
-| `audit/Test-WindowsOpenPorts.ps1` | – | – | Prueft lauschende Ports und Prozesse auf unerwartete oder nicht autorisierte Bindungen. |
-| `audit/Test-WindowsLapsConfiguration.ps1` | – | – | Prueft, ob LAPS korrekt installiert, konfiguriert und fuer Computerkonten aktiv ist. |
-| `audit/Test-WindowsRemoteManagement.ps1` | – | – | Prueft WinRM-Konfiguration, Listener, Authentifizierungseinstellungen und Firewall-Regeln. |
-| `audit/Test-WindowsCredentialGuardStatus.ps1` | – | – | Prueft, ob Credential Guard aktiviert ist und korrekt auf unterstuetzten Systemen laeuft. |
-| `audit/Test-WindowsUacConfiguration.ps1` | – | – | Prueft UAC-Einstellungen auf Konformitaet mit der definierten Sicherheits-Baseline. |
+| `audit/Test-WindowsBitLockerStatus.ps1` | [ps1](WindowsServer/audit/Test-WindowsBitLockerStatus.ps1) | [md](WindowsServer/audit/Test-WindowsBitLockerStatus.md) | Prueft den BitLocker-Verschluesselungsstatus aller Volumes und meldet unverschluesselte Laufwerke. |
+| `audit/Test-WindowsDefenderStatus.ps1` | [ps1](WindowsServer/audit/Test-WindowsDefenderStatus.ps1) | [md](WindowsServer/audit/Test-WindowsDefenderStatus.md) | Prueft Windows Defender/AV-Schutzstatus, Signaturen und Echtzeitschutz auf Servern. |
+| `audit/Test-WindowsSmb1Status.ps1` | [ps1](WindowsServer/audit/Test-WindowsSmb1Status.ps1) | [md](WindowsServer/audit/Test-WindowsSmb1Status.md) | Prueft, ob das unsichere SMB1-Protokoll server-weit aktiv ist. |
+| `audit/Test-WindowsAuditPolicy.ps1` | [ps1](WindowsServer/audit/Test-WindowsAuditPolicy.ps1) | [md](WindowsServer/audit/Test-WindowsAuditPolicy.md) | Prueft die konfigurierten Auditrichtlinien auf Vollstaendigkeit und Sicherheits-Baseline-Konformitaet. |
+| `audit/Test-WindowsOpenPorts.ps1` | [ps1](WindowsServer/audit/Test-WindowsOpenPorts.ps1) | [md](WindowsServer/audit/Test-WindowsOpenPorts.md) | Prueft lauschende Ports und Prozesse auf unerwartete oder nicht autorisierte Bindungen. |
+| `audit/Test-WindowsLapsConfiguration.ps1` | [ps1](WindowsServer/audit/Test-WindowsLapsConfiguration.ps1) | [md](WindowsServer/audit/Test-WindowsLapsConfiguration.md) | Prueft, ob LAPS korrekt installiert, konfiguriert und fuer Computerkonten aktiv ist. |
+| `audit/Test-WindowsRemoteManagement.ps1` | [ps1](WindowsServer/audit/Test-WindowsRemoteManagement.ps1) | [md](WindowsServer/audit/Test-WindowsRemoteManagement.md) | Prueft WinRM-Konfiguration, Listener, Authentifizierungseinstellungen und Firewall-Regeln. |
+| `audit/Test-WindowsCredentialGuardStatus.ps1` | [ps1](WindowsServer/audit/Test-WindowsCredentialGuardStatus.ps1) | [md](WindowsServer/audit/Test-WindowsCredentialGuardStatus.md) | Prueft, ob Credential Guard aktiviert ist und korrekt auf unterstuetzten Systemen laeuft. |
+| `audit/Test-WindowsUacConfiguration.ps1` | [ps1](WindowsServer/audit/Test-WindowsUacConfiguration.ps1) | [md](WindowsServer/audit/Test-WindowsUacConfiguration.md) | Prueft UAC-Einstellungen auf Konformitaet mit der definierten Sicherheits-Baseline. |
+| `audit/Test-WindowsBackupStatus.ps1` | [ps1](WindowsServer/audit/Test-WindowsBackupStatus.ps1) | [md](WindowsServer/audit/Test-WindowsBackupStatus.md) | Prueft Windows-Backups auf Alter, Fehler und fehlende Sicherungen. |
+| `audit/Test-WindowsCertificateAuthorityHealth.ps1` | [ps1](WindowsServer/audit/Test-WindowsCertificateAuthorityHealth.ps1) | [md](WindowsServer/audit/Test-WindowsCertificateAuthorityHealth.md) | Prueft CA-Dienste, CRL/AIA-Erreichbarkeit und Zertifizierungsstellenzustand. |
+| `audit/Test-WindowsDhcpScopeUtilization.ps1` | [ps1](WindowsServer/audit/Test-WindowsDhcpScopeUtilization.ps1) | [md](WindowsServer/audit/Test-WindowsDhcpScopeUtilization.md) | Prueft DHCP-Scopes auf Auslastung, freie Adressen und Reservierungskonflikte. |
+| `audit/Test-WindowsDnsServerHealth.ps1` | [ps1](WindowsServer/audit/Test-WindowsDnsServerHealth.ps1) | [md](WindowsServer/audit/Test-WindowsDnsServerHealth.md) | Prueft DNS-Dienst, Zonenladung, Forwarder und kritische DNS-Ereignisse. |
+| `audit/Test-WindowsEventForwarding.ps1` | [ps1](WindowsServer/audit/Test-WindowsEventForwarding.ps1) | [md](WindowsServer/audit/Test-WindowsEventForwarding.md) | Prueft Windows Event Forwarding auf Abonnements, Quellen und Sammlerzustand. |
+| `audit/Test-WindowsIisSiteHealth.ps1` | [ps1](WindowsServer/audit/Test-WindowsIisSiteHealth.ps1) | [md](WindowsServer/audit/Test-WindowsIisSiteHealth.md) | Prueft IIS-Sites, App Pools, Bindings und Zertifikate auf Betriebszustand. |
+| `audit/Test-WindowsLocalAccountPolicy.ps1` | [ps1](WindowsServer/audit/Test-WindowsLocalAccountPolicy.ps1) | [md](WindowsServer/audit/Test-WindowsLocalAccountPolicy.md) | Prueft lokale Kontorichtlinien, Gastkonto, Kennwortalter und Sperrregeln. |
+| `audit/Test-WindowsSmbSigning.ps1` | [ps1](WindowsServer/audit/Test-WindowsSmbSigning.ps1) | [md](WindowsServer/audit/Test-WindowsSmbSigning.md) | Prueft SMB-Signing-Konfiguration und Abweichungen von der Sicherheitsbaseline. |
+| `audit/Test-WindowsTlsConfiguration.ps1` | [ps1](WindowsServer/audit/Test-WindowsTlsConfiguration.ps1) | [md](WindowsServer/audit/Test-WindowsTlsConfiguration.md) | Prueft TLS-Versionen, Cipher Suites und SCHANNEL-Haertung. |
+| `audit/Test-WindowsUpdateServiceHealth.ps1` | [ps1](WindowsServer/audit/Test-WindowsUpdateServiceHealth.ps1) | [md](WindowsServer/audit/Test-WindowsUpdateServiceHealth.md) | Prueft Windows-Update-Dienste, Komponenten und letzte Suchlaeufe. |
+| `audit/Test-WindowsVssWriterHealth.ps1` | [ps1](WindowsServer/audit/Test-WindowsVssWriterHealth.ps1) | [md](WindowsServer/audit/Test-WindowsVssWriterHealth.md) | Prueft VSS Writer auf Fehler, stabile Zustaende und Backup-Bereitschaft. |
+| `audit/Test-WindowsWsusHealth.ps1` | [ps1](WindowsServer/audit/Test-WindowsWsusHealth.ps1) | [md](WindowsServer/audit/Test-WindowsWsusHealth.md) | Prueft WSUS-Synchronisation, Clients, abgelehnte Updates und Datenbankzustand. |
 
 #### [`provisioning/`](WindowsServer/provisioning/README.md)
 
@@ -628,13 +731,25 @@ Diese Skripte installieren oder konfigurieren Windows-Server-Ressourcen und Betr
 | `provisioning/Set-WindowsServiceStartupType.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsServiceStartupType.ps1) | [md](WindowsServer/provisioning/Set-WindowsServiceStartupType.md) | Aendert Windows Service Startup Type anhand definierter Vorgaben. |
 | `provisioning/Set-WindowsTimeConfiguration.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsTimeConfiguration.ps1) | [md](WindowsServer/provisioning/Set-WindowsTimeConfiguration.md) | Aendert Windows Time Configuration anhand definierter Vorgaben. |
 | `provisioning/Set-WindowsUpdatePolicy.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsUpdatePolicy.ps1) | [md](WindowsServer/provisioning/Set-WindowsUpdatePolicy.md) | Aendert Windows Update Policy anhand definierter Vorgaben. |
-| `provisioning/Enable-WindowsBitLocker.ps1` | – | – | Aktiviert BitLocker-Laufwerkverschluesselung auf definierten Volumes mit konfigurierbarem Schutztyp. |
-| `provisioning/Set-WindowsAuditPolicy.ps1` | – | – | Konfiguriert Windows-Auditrichtlinien (Anmeldung, Objektzugriff, Rechteverwendung) nach Sicherheits-Baseline. |
-| `provisioning/Set-WindowsRemoteManagement.ps1` | – | – | Konfiguriert WinRM-Listener, Authentifizierung und HTTPS-Bindung nach definierten Vorgaben. |
-| `provisioning/Set-WindowsRegistryKey.ps1` | – | – | Setzt Registry-Schluessel und -Werte nach definierten Haertungsvorgaben auf einem oder mehreren Servern. |
-| `provisioning/Set-WindowsPowerManagement.ps1` | – | – | Konfiguriert das Energiesparprofil auf Servern (Hochleistung, Ausgewogen) nach definierten Vorgaben. |
-| `provisioning/Enable-WindowsLaps.ps1` | – | – | Aktiviert und konfiguriert LAPS (Local Administrator Password Solution) fuer Computerkonten. |
-| `provisioning/Set-WindowsDefenderExclusions.ps1` | – | – | Konfiguriert Defender-Ausnahmen (Pfade, Prozesse, Erweiterungen) nach definierten Vorgaben. |
+| `provisioning/Enable-WindowsBitLocker.ps1` | [ps1](WindowsServer/provisioning/Enable-WindowsBitLocker.ps1) | [md](WindowsServer/provisioning/Enable-WindowsBitLocker.md) | Aktiviert BitLocker-Laufwerkverschluesselung auf definierten Volumes mit konfigurierbarem Schutztyp. |
+| `provisioning/Set-WindowsAuditPolicy.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsAuditPolicy.ps1) | [md](WindowsServer/provisioning/Set-WindowsAuditPolicy.md) | Konfiguriert Windows-Auditrichtlinien (Anmeldung, Objektzugriff, Rechteverwendung) nach Sicherheits-Baseline. |
+| `provisioning/Set-WindowsRemoteManagement.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsRemoteManagement.ps1) | [md](WindowsServer/provisioning/Set-WindowsRemoteManagement.md) | Konfiguriert WinRM-Listener, Authentifizierung und HTTPS-Bindung nach definierten Vorgaben. |
+| `provisioning/Set-WindowsRegistryKey.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsRegistryKey.ps1) | [md](WindowsServer/provisioning/Set-WindowsRegistryKey.md) | Setzt Registry-Schluessel und -Werte nach definierten Haertungsvorgaben auf einem oder mehreren Servern. |
+| `provisioning/Set-WindowsPowerManagement.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsPowerManagement.ps1) | [md](WindowsServer/provisioning/Set-WindowsPowerManagement.md) | Konfiguriert das Energiesparprofil auf Servern (Hochleistung, Ausgewogen) nach definierten Vorgaben. |
+| `provisioning/Enable-WindowsLaps.ps1` | [ps1](WindowsServer/provisioning/Enable-WindowsLaps.ps1) | [md](WindowsServer/provisioning/Enable-WindowsLaps.md) | Aktiviert und konfiguriert LAPS (Local Administrator Password Solution) fuer Computerkonten. |
+| `provisioning/Set-WindowsDefenderExclusions.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsDefenderExclusions.ps1) | [md](WindowsServer/provisioning/Set-WindowsDefenderExclusions.md) | Konfiguriert Defender-Ausnahmen (Pfade, Prozesse, Erweiterungen) nach definierten Vorgaben. |
+| `provisioning/Add-WindowsDhcpReservation.ps1` | [ps1](WindowsServer/provisioning/Add-WindowsDhcpReservation.ps1) | [md](WindowsServer/provisioning/Add-WindowsDhcpReservation.md) | Legt eine DHCP-Reservierung nach MAC-Adresse und Scope an. |
+| `provisioning/Add-WindowsDnsRecord.ps1` | [ps1](WindowsServer/provisioning/Add-WindowsDnsRecord.ps1) | [md](WindowsServer/provisioning/Add-WindowsDnsRecord.md) | Fuegt einen DNS-Record in einer vorhandenen Zone hinzu. |
+| `provisioning/Enable-WindowsBackup.ps1` | [ps1](WindowsServer/provisioning/Enable-WindowsBackup.ps1) | [md](WindowsServer/provisioning/Enable-WindowsBackup.md) | Aktiviert Windows Server Backup mit Ziel, Zeitplan und Einschlussregeln. |
+| `provisioning/New-WindowsDhcpScope.ps1` | [ps1](WindowsServer/provisioning/New-WindowsDhcpScope.ps1) | [md](WindowsServer/provisioning/New-WindowsDhcpScope.md) | Legt einen DHCP-Scope mit Adressbereich, Optionen und Lease-Zeit an. |
+| `provisioning/New-WindowsIisSite.ps1` | [ps1](WindowsServer/provisioning/New-WindowsIisSite.ps1) | [md](WindowsServer/provisioning/New-WindowsIisSite.md) | Legt eine IIS-Site mit Pfad, Binding und Anwendungspool an. |
+| `provisioning/New-WindowsLocalUser.ps1` | [ps1](WindowsServer/provisioning/New-WindowsLocalUser.ps1) | [md](WindowsServer/provisioning/New-WindowsLocalUser.md) | Legt einen lokalen Benutzer nach definierten Vorgaben an. |
+| `provisioning/Set-WindowsDnsForwarder.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsDnsForwarder.ps1) | [md](WindowsServer/provisioning/Set-WindowsDnsForwarder.md) | Konfiguriert DNS-Forwarder und optional Root-Hints nach Vorgabe. |
+| `provisioning/Set-WindowsEventForwarding.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsEventForwarding.ps1) | [md](WindowsServer/provisioning/Set-WindowsEventForwarding.md) | Konfiguriert Windows Event Forwarding mit Sammler, Quelle und Abonnement. |
+| `provisioning/Set-WindowsIisBinding.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsIisBinding.ps1) | [md](WindowsServer/provisioning/Set-WindowsIisBinding.md) | Setzt oder aktualisiert IIS-Bindings inklusive Zertifikatszuordnung. |
+| `provisioning/Set-WindowsSmbSigning.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsSmbSigning.ps1) | [md](WindowsServer/provisioning/Set-WindowsSmbSigning.md) | Konfiguriert SMB-Signing nach Sicherheitsbaseline. |
+| `provisioning/Set-WindowsTlsConfiguration.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsTlsConfiguration.ps1) | [md](WindowsServer/provisioning/Set-WindowsTlsConfiguration.md) | Konfiguriert TLS-Versionen, Cipher Suites und SCHANNEL-Einstellungen. |
+| `provisioning/Set-WindowsWsusConfiguration.ps1` | [ps1](WindowsServer/provisioning/Set-WindowsWsusConfiguration.ps1) | [md](WindowsServer/provisioning/Set-WindowsWsusConfiguration.md) | Konfiguriert WSUS-Produkte, Klassifizierungen, Synchronisation und Zielgruppen. |
 
 #### [`maintenance/`](WindowsServer/maintenance/README.md)
 
@@ -658,10 +773,17 @@ Diese Skripte decken Wartung, Deaktivierung und Rueckbau auf Windows Servern ab.
 | `maintenance/Remove-WindowsServerCertificate.ps1` | [ps1](WindowsServer/maintenance/Remove-WindowsServerCertificate.ps1) | [md](WindowsServer/maintenance/Remove-WindowsServerCertificate.md) | Entfernt Windows Server Certificate kontrolliert nach Freigabe oder Rueckbauplan. |
 | `maintenance/Restart-WindowsServiceIfStopped.ps1` | [ps1](WindowsServer/maintenance/Restart-WindowsServiceIfStopped.ps1) | [md](WindowsServer/maintenance/Restart-WindowsServiceIfStopped.md) | Startet Windows Service If Stopped kontrolliert neu. |
 | `maintenance/Uninstall-WindowsServerRole.ps1` | [ps1](WindowsServer/maintenance/Uninstall-WindowsServerRole.ps1) | [md](WindowsServer/maintenance/Uninstall-WindowsServerRole.md) | Deinstalliert Windows Server Role nach Rueckbauplan. |
-| `maintenance/Invoke-WindowsDefenderScan.ps1` | – | – | Loest einen Windows-Defender-Scan (Quick, Full oder Custom) auf einem oder mehreren Servern aus. |
-| `maintenance/Repair-WindowsImage.ps1` | – | – | Fuehrt DISM- und SFC-Pruefungen aus und repariert das Windows-Systemimage bei Fehlern. |
-| `maintenance/Clear-WindowsUpdateCache.ps1` | – | – | Bereinigt den Windows-Update-Cache (SoftwareDistribution) nach definierten Regeln. |
-| `maintenance/Reset-WindowsNetworkStack.ps1` | – | – | Setzt den Windows-Netzwerk-Stack (Winsock, TCP/IP) bei Konfigurationsfehlern oder Korruption zurueck. |
+| `maintenance/Invoke-WindowsDefenderScan.ps1` | [ps1](WindowsServer/maintenance/Invoke-WindowsDefenderScan.ps1) | [md](WindowsServer/maintenance/Invoke-WindowsDefenderScan.md) | Loest einen Windows-Defender-Scan (Quick, Full oder Custom) auf einem oder mehreren Servern aus. |
+| `maintenance/Repair-WindowsImage.ps1` | [ps1](WindowsServer/maintenance/Repair-WindowsImage.ps1) | [md](WindowsServer/maintenance/Repair-WindowsImage.md) | Fuehrt DISM- und SFC-Pruefungen aus und repariert das Windows-Systemimage bei Fehlern. |
+| `maintenance/Clear-WindowsUpdateCache.ps1` | [ps1](WindowsServer/maintenance/Clear-WindowsUpdateCache.ps1) | [md](WindowsServer/maintenance/Clear-WindowsUpdateCache.md) | Bereinigt den Windows-Update-Cache (SoftwareDistribution) nach definierten Regeln. |
+| `maintenance/Reset-WindowsNetworkStack.ps1` | [ps1](WindowsServer/maintenance/Reset-WindowsNetworkStack.ps1) | [md](WindowsServer/maintenance/Reset-WindowsNetworkStack.md) | Setzt den Windows-Netzwerk-Stack (Winsock, TCP/IP) bei Konfigurationsfehlern oder Korruption zurueck. |
+| `maintenance/Clear-WindowsTempProfiles.ps1` | [ps1](WindowsServer/maintenance/Clear-WindowsTempProfiles.ps1) | [md](WindowsServer/maintenance/Clear-WindowsTempProfiles.md) | Bereinigt temporaere oder verwaiste Benutzerprofile nach Alter und Freigabe. |
+| `maintenance/Invoke-WindowsBackup.ps1` | [ps1](WindowsServer/maintenance/Invoke-WindowsBackup.ps1) | [md](WindowsServer/maintenance/Invoke-WindowsBackup.md) | Startet eine definierte Windows-Server-Sicherung und protokolliert das Ergebnis. |
+| `maintenance/Invoke-WindowsCertificateAuthorityBackup.ps1` | [ps1](WindowsServer/maintenance/Invoke-WindowsCertificateAuthorityBackup.ps1) | [md](WindowsServer/maintenance/Invoke-WindowsCertificateAuthorityBackup.md) | Sichert CA-Datenbank, Konfiguration und relevante Zertifizierungsstelleninformationen. |
+| `maintenance/Invoke-WindowsWsusCleanup.ps1` | [ps1](WindowsServer/maintenance/Invoke-WindowsWsusCleanup.ps1) | [md](WindowsServer/maintenance/Invoke-WindowsWsusCleanup.md) | Bereinigt WSUS-Updates, Computerobjekte und nicht mehr benoetigte Dateien. |
+| `maintenance/Repair-WindowsUpdateClient.ps1` | [ps1](WindowsServer/maintenance/Repair-WindowsUpdateClient.ps1) | [md](WindowsServer/maintenance/Repair-WindowsUpdateClient.md) | Repariert Windows-Update-Komponenten und startet relevante Dienste neu. |
+| `maintenance/Restart-WindowsDnsService.ps1` | [ps1](WindowsServer/maintenance/Restart-WindowsDnsService.ps1) | [md](WindowsServer/maintenance/Restart-WindowsDnsService.md) | Startet den DNS-Dienst kontrolliert neu und prueft den Dienststatus. |
+| `maintenance/Restart-WindowsIisAppPool.ps1` | [ps1](WindowsServer/maintenance/Restart-WindowsIisAppPool.ps1) | [md](WindowsServer/maintenance/Restart-WindowsIisAppPool.md) | Startet einen IIS-Anwendungspool kontrolliert neu. |
 
 ### docs
 
